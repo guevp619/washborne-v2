@@ -1,0 +1,13 @@
+/* Washborne homepage, site review changes (December 18, 2026). Loads after phone-20261218.css. */
+/* Case study: "Thousands" is a word, not a number, so it is set a little smaller to fit beside the other figures. */
+#results .stat-word{font-size:40px}
+@media (min-width:1024px){#results .stat-word{font-size:48px}}
+@media (max-width:1023.98px){#results .stat-word{font-size:21px;line-height:34px}}
+/* Packages: the monthly support line under each price. */
+.pkg-support{max-width:34ch}
+/* Insurance defense example: wider date column for the labels. */
+#example-insurance .wbm-date{width:58px}
+@media (max-width:1023.98px){#example-insurance .container-wb{gap:28px}}
+@media (max-width:1023.98px){#results .mono-label{min-height:60px}}
+#results dt.mono-label{min-height:2.9em}
+@media (max-width:1023.98px){.hero-text>.hero-sub{order:3;font-size:15.5px}}
