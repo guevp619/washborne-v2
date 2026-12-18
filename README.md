@@ -50,7 +50,7 @@ Built on master after the fourth publish, which is also not live yet (washborne.
 * "Gets better over time" is now "You control AI upgrades", with "We do not use your client documents to train AI models".
 * Homepage: new supporting copy, Request a 30-minute consultation, Installed and supported by Paul Guevara, Pilot installations from $9,000, including hardware. The speed promises (seconds, minutes) are gone.
 * Demo question now asks for a timeline of the parent's requests and CSE meetings with a cited email. A second, static insurance defense simulation (fictional records) sits under the hero.
-* Case study: no exact message counts (says thousands of emails and text messages until the numbers are confirmed), new labels.
+* Case study: no exact message counts (36,000: about 30,000 texts and 6,000 emails, confirmed by the owner 2026-12-18), new labels.
 * Pricing: $9,000 Pilot installation, flat $1,000 a month support for any package with unlimited users, 12-month minimum then month to month with 30 days' notice, $21,000 first year, hardware and AI keep working if support stops. Packages renamed Firmwide and High-Volume Review. The 3 to 4 year replacement line is gone.
 * Bio, FAQ (2 rewritten answers, 7 new questions), consultation contact section, legal page qualifications and source links, comparison fixes, security wording, grammar list.
 * New stylesheet public/assets/review-20261218.css (homepage only) for the new elements.
