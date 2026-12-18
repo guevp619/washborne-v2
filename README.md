@@ -25,3 +25,11 @@ The second publish that day changed:
 
 * The case study says the private AI ran on a computer inside Neal Rosenberg's office (it said computers before).
 * The older share image, og-washborne-private-ai-v1.png, is served again, so the live site and this copy match file for file.
+
+The third publish that day made fixes 1 to 4 from the site review. Its build copies the live site, then swaps in the changed and new files from this repo at commit fa3cb43, checking every file against the tested copy.
+
+* Every booking button and the booking headings say Book a call. It is the one label that fits next to the logo on a phone.
+* On phones the intro, the button and the price line come before the demo (public/assets/hero-20261218.css, homepage only), and the demo opens with its sample answer already showing (public/assets/chat-demo-20261218.js).
+* The headline says Your AI works in-house, in the page titles too, with a new share image, og-washborne-private-ai-v3.png. The copy says no client data where it said never or nothing.
+* Support replies the same business day, every setting is handed over in writing at installation, and setups shared across the office have a login for each person with access by matter. This is in Packages, two new FAQ answers, and the security overview.
+* No booking calendar yet: the buttons still lead to the contact form, which drafts an email to office@washborne.com.
