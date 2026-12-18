@@ -1,0 +1,45 @@
+/* Washborne fixes (December 18, 2026). Loads after the light theme.
+   Phones: a short booking button in the header, larger tap targets, the comparison table as cards,
+   and no doubled lines between sections. */
+
+/* Header: a short booking button on phones, where the full one is hidden. */
+.hdr-cta-sm{display:none}
+@media (max-width:639.98px){
+  .site-header .hdr-cta-sm{display:inline-flex;min-height:44px;padding:0 14px;font-size:14px;line-height:1;white-space:nowrap}
+}
+@media (max-width:359.98px){.site-header .hdr-cta-sm{display:none}}
+
+/* Larger tap targets. */
+.site-header .menu-toggle{width:44px;height:44px}
+.site-header a[aria-label="Washborne, home"]{display:inline-flex;align-items:center;min-height:44px}
+.text-link{padding-block:10px;margin-block:-10px}
+@media (pointer:coarse){
+  footer nav li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+  footer nav ul.space-y-2>li:not([hidden])~li:not([hidden]){margin-top:0}
+  .wbm-try button,.wbm-send{min-height:40px}
+}
+
+/* Demo: no text smaller than 12px on phones. */
+@media (max-width:639.98px){.wbm-chip,.wbm-status,.wbm-src,.wbm-model{font-size:12px}}
+
+/* One line between sections on phones, not two. */
+@media (max-width:1023.98px){
+  #packages dl>div:last-child{border-bottom-width:0}
+  #compliance .grid>article:last-child{border-bottom-width:0}
+}
+
+/* Comparison table: on phones, each question becomes a card with the three answers stacked and labeled. */
+@media (max-width:767.98px){
+  .table-scroll{overflow:visible;border-width:0}
+  .table-scroll table.cmp{min-width:0}
+  .table-scroll table.cmp thead{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .table-scroll table.cmp,.table-scroll table.cmp tbody,.table-scroll table.cmp tr,.table-scroll table.cmp th,.table-scroll table.cmp td{display:block;width:auto}
+  .table-scroll table.cmp tbody tr{margin:0 0 16px;border:1px solid var(--line);background:var(--surface)}
+  .table-scroll table.cmp tbody tr:last-child{margin-bottom:0}
+  .table-scroll table.cmp tbody th{padding:16px;font-size:16px;font-weight:600;background:var(--canvas);border-bottom:1px solid var(--line)}
+  .table-scroll table.cmp tbody td{padding:14px 16px;border-left-width:0}
+  .table-scroll table.cmp tbody td+td{border-top:1px solid var(--line)}
+  .table-scroll table.cmp td[data-label]::before{content:attr(data-label);display:block;margin-bottom:6px;font-family:IBM Plex Mono,ui-monospace,monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .table-scroll table.cmp td.bg-surface[data-label]::before{color:var(--brass)}
+  .cmp-hint{display:none}
+}

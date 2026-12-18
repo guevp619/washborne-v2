@@ -1,0 +1,7 @@
+{
+  "name": "washborne-website",
+  "private": true,
+  "scripts": {
+    "build": "command -v python3 >/dev/null 2>&1 || dnf install -y python3; python3 build.py"
+  }
+}

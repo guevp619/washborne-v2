@@ -1,0 +1,125 @@
+/* Washborne light theme (December 17, 2026). Loads after the main stylesheet and overrides its dark colors. */
+:root{--canvas:#F8F7F4;--surface:#FFFFFF;--line:#E3DED4;--ink:#0F0E0D;--muted:#57534C;--brass:#7D5F33;--boundary:#A3423C;color-scheme:light}
+html{background:var(--canvas)}
+body,.bg-canvas{background-color:var(--canvas);color:var(--ink)}
+.bg-surface{background-color:var(--surface)}
+h1,h2,h3,.text-ink,.hover\:text-ink:hover,.prose-wb strong,.prose-wb a,.text-link,.btn-ghost{color:var(--ink)}
+.text-muted,.lede,.mono-label,.prose-wb p,.prose-wb li{color:var(--muted)}
+.eyebrow,.text-brass{color:var(--brass)}
+.section-wb,.border-line,.btn-ghost,img.border-line{border-color:var(--line)}
+@media (min-width:768px){.md\:border-line{border-color:var(--line)}}
+.border-brass,.focus\:border-brass:focus{border-color:var(--brass)}
+.bg-brass,.focus\:bg-brass:focus{background-color:var(--brass)}
+.focus\:text-canvas:focus{color:var(--canvas)}
+.btn-primary{background-color:var(--ink);border-color:var(--ink);color:#FFFFFF}
+.btn-primary:hover{background-color:#2B2926;border-color:#2B2926}
+.btn-ghost:hover{border-color:var(--muted)}
+.text-link,.prose-wb a{text-decoration-color:#C9C2B5}
+.text-link:hover,.prose-wb a:hover{text-decoration-color:var(--ink)}
+.js .site-header.is-scrolled{background:rgba(248,247,244,.9);border-bottom-color:var(--line)}
+.placeholder\:text-muted\/70::-moz-placeholder{color:rgba(87,83,76,.7)}
+.placeholder\:text-muted\/70::placeholder{color:rgba(87,83,76,.7)}
+input,select,textarea{background-color:#FFFFFF}
+
+/* Diagrams: the drawings use fixed colors, so map each one to its light equivalent. */
+svg [fill="#F2EFE9"]{fill:var(--ink)}
+svg [stroke="#F2EFE9"]{stroke:var(--ink)}
+svg [fill="#A4A099"]{fill:var(--muted)}
+svg [stroke="#A4A099"]{stroke:#8E887D}
+svg [fill="#121214"]{fill:var(--surface)}
+svg [stroke="#3A3A40"]{stroke:#CFC8BB}
+svg [fill="#B89B6A"]{fill:var(--brass)}
+svg [stroke="#B89B6A"]{stroke:var(--brass)}
+svg [stroke="#8C4A47"]{stroke:var(--boundary)}
+
+/* Hero: the tagline in two lines, and Paul's photo next to his name. */
+.hero-h1{font-size:40px;line-height:1.06}
+.hero-h1-2{display:block;color:var(--muted)}
+@media (min-width:640px){.hero-h1{font-size:54px}}
+@media (min-width:1024px){.hero-h1{font-size:56px}}
+.hero-avatar{width:56px;height:56px;flex:none;border-radius:9999px;border:1px solid var(--line);object-fit:cover;object-position:50% 15%}
+
+/* Case study numbers */
+.stat-num{font-family:Newsreader Variable,Newsreader,Georgia,serif;font-size:48px;line-height:1;color:var(--ink)}
+@media (min-width:1024px){.stat-num{font-size:56px}}
+
+/* Hero picture: an illustration of the private AI chat on the office computer (sample files only). */
+.wbm-fig{margin:0}
+.wbm{background:#FFFFFF;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 1px 2px rgba(15,14,13,.04),0 14px 36px rgba(15,14,13,.08);font-family:Inter Variable,Inter,system-ui,sans-serif;color:var(--ink);text-align:left}
+.wbm-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:#FBFAF8}
+.wbm-dots{display:flex;gap:6px}
+.wbm-dots i{display:block;width:9px;height:9px;border-radius:50%;background:#DDD8CE}
+.wbm-title{flex:1;font-size:12.5px;color:var(--muted)}
+.wbm-status{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:#FFFFFF;font-size:11.5px;color:var(--ink)}
+.wbm-status b{display:block;width:7px;height:7px;border-radius:50%;background:#4E7A4F}
+.wbm-body{padding:18px 18px 16px}
+.wbm-files,.wbm-src{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.wbm-chip{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid #ECE8E0;border-radius:6px;background:#F3F1EC;font-family:IBM Plex Mono,ui-monospace,monospace;font-size:11.5px;line-height:1;color:var(--muted)}
+.wbm-q{width:fit-content;max-width:88%;margin:14px 0 0 auto;padding:10px 12px;border-radius:10px 10px 2px 10px;background:var(--ink);color:#FFFFFF;font-size:14px;line-height:1.5}
+.wbm-a{margin-top:14px;font-size:14px;line-height:1.55}
+.wbm-list{margin:8px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.wbm-list li{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.wbm-date{flex:none;width:52px;font-family:IBM Plex Mono,ui-monospace,monospace;font-size:12px;color:var(--brass)}
+.wbm-text{flex:1}
+.wbm-list sup{font-family:IBM Plex Mono,ui-monospace,monospace;font-size:10.5px;color:var(--muted)}
+.wbm-src{margin-top:10px;font-size:11.5px;color:var(--muted)}
+.wbm-input{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:13.5px;color:#8E887D}
+.wbm-model{font-family:IBM Plex Mono,ui-monospace,monospace;font-size:11.5px;color:var(--muted)}
+.wbm-cap{margin-top:12px;font-size:13px;line-height:1.5;color:var(--muted)}
+
+/* Chat illustration animation. It plays once; the finished picture shows without JavaScript or with reduced motion. */
+.wbm-a{position:relative}
+.wbm-field{flex:1;min-width:0;display:flex;overflow:hidden}
+.wbm-typed{white-space:nowrap}
+.wbm-field.is-typing{justify-content:flex-end}
+.wbm-field.is-typing .wbm-typed{color:var(--ink)}
+.wbm-field.is-typing .wbm-typed::after{content:"";display:inline-block;width:1px;height:1.05em;margin-left:1px;vertical-align:-2px;background:var(--ink);animation:wbm-caret 1s steps(1) infinite}
+@keyframes wbm-caret{50%{opacity:0}}
+.wbm-thinking{position:absolute;left:0;top:7px;display:flex;gap:4px;opacity:0;transition:opacity .2s ease}
+.wbm-thinking.is-in{opacity:1}
+.wbm-thinking i{display:block;width:6px;height:6px;border-radius:50%;background:#B9B2A5;animation:wbm-dot 1s infinite ease-in-out}
+.wbm-thinking i:nth-child(2){animation-delay:.15s}
+.wbm-thinking i:nth-child(3){animation-delay:.3s}
+@keyframes wbm-dot{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.wbm.is-anim [data-chat-q],.wbm.is-anim [data-chat-step]{opacity:0;transform:translateY(6px);transition:opacity .35s ease,transform .35s ease}
+.wbm.is-anim [data-chat-q].is-in,.wbm.is-anim [data-chat-step].is-in{opacity:1;transform:none}
+
+/* Phones and tablets: show the animated LM Studio chat right under the headline, on the first screen. */
+.wbm-title b{font-weight:600;color:var(--ink)}
+@media (max-width:1023.98px){
+.hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+.hero-text{display:contents}
+.hero-text>.eyebrow{order:1}
+.hero-text>h1{order:2}
+.hero-chat{order:3;margin-top:28px}
+.hero-text>.lede{order:4}
+.hero-text>div{order:5}
+}
+
+/* Desktop: keep the headline still while the demo's answers change length. */
+@media (min-width:1024px){.hero-grid{align-items:start}}
+
+/* LM Studio demo: visitors ask about the sample files. Answers are written in advance; nothing typed leaves the browser. */
+.wbm-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wbm-a.is-wait{min-height:22px}
+.wbm-new{animation:wbm-up .3s ease both}
+@keyframes wbm-up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wbm-more{margin-top:6px}
+.wbm-date.is-miss{color:var(--boundary);font-weight:600}
+.wbm-quote{margin:8px 0 0;padding:10px 12px;border-left:2px solid var(--brass);border-radius:0 6px 6px 0;background:#FBFAF8}
+.wbm-note{margin-top:8px;font-size:12px;color:var(--muted)}
+.wbm-try{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.wbm-try button{flex:none;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#FFFFFF;font:inherit;font-size:12.5px;line-height:1.25;color:var(--ink);white-space:nowrap;cursor:pointer}
+.wbm-try button:hover{border-color:var(--muted)}
+.wbm-try button:focus-visible,.wbm-send:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+@media (max-width:639.98px){.wbm-try{flex-wrap:nowrap;overflow-x:auto;margin-left:-18px;margin-right:-18px;padding:0 18px 2px;scrollbar-width:none}.wbm-try::-webkit-scrollbar{display:none}}
+.wbm-form{margin-top:12px;padding:4px 4px 4px 12px;color:var(--ink)}
+.wbm-form:focus-within{border-color:var(--muted)}
+.wbm-ask{flex:1;min-width:0;padding:6px 0;border:0;background:transparent;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);outline:none}
+.wbm-ask::placeholder{color:#8E887D;opacity:1}
+.wbm-send{flex:none;padding:8px 14px;border:0;border-radius:6px;background:var(--ink);color:#FFFFFF;font:inherit;font-size:13.5px;font-weight:600;line-height:1.2;cursor:pointer}
+.wbm-send:hover{background:#2B2926}
+@media (prefers-reduced-motion:reduce){.wbm-new{animation:none}}
+
+/* Packages that are priced after a walkthrough. */
+.pkg-quote{display:flex;align-items:flex-end;min-height:46px;font-size:22px;line-height:1.2}

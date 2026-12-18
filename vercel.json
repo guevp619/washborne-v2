@@ -38,7 +38,7 @@
     },
     {
       "source": "/for-your-firm",
-      "destination": "/#comparison",
+      "destination": "/compare",
       "statusCode": 301
     },
     {
@@ -49,6 +49,16 @@
     {
       "source": "/advisors",
       "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comparison",
+      "destination": "/compare",
+      "statusCode": 301
+    },
+    {
+      "source": "/compliance",
+      "destination": "/why-it-matters",
       "statusCode": 301
     }
   ],
