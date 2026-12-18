@@ -33,3 +33,10 @@ The third publish that day made fixes 1 to 4 from the site review. Its build cop
 * The headline says Your AI works in-house, in the page titles too, with a new share image, og-washborne-private-ai-v3.png. The copy says no client data where it said never or nothing.
 * Support replies the same business day, every setting is handed over in writing at installation, and setups shared across the office have a login for each person with access by matter. This is in Packages, two new FAQ answers, and the security overview.
 * No booking calendar yet: the buttons still lead to the contact form, which drafts an email to office@washborne.com.
+
+The fourth publish that day made the homepage on phones and tablets look closer to desktop, in public/assets/phone-20261218.css, which only the homepage loads. Desktop, 1024px and wider, is unchanged.
+
+* The case study numbers sit in one row, and a small photo sits beside the bio instead of a full width one.
+* The four points under How it works and the four setup steps sit two by two (four across on tablets).
+* The packages sit side by side in a row you swipe on phones, with the next one peeking in, and three across on tablets.
+* Headings, intros and the gaps between sections are smaller, so the page is about a fifth shorter on a phone.
