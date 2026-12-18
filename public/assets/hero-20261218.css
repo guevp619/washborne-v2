@@ -1,0 +1,8 @@
+/* Washborne homepage hero (December 18, 2026, third publish). Loads after fixes-20261218.css.
+   Phones and tablets: the headline, intro, booking button and price line come first, and the demo follows,
+   so the first screen always has a way to book a call. */
+@media (max-width:1023.98px){
+  .hero-text>.lede{order:3}
+  .hero-text>div{order:4}
+  .hero-chat{order:5;margin-top:44px}
+}
