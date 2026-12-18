@@ -1,0 +1,66 @@
+/* Washborne homepage on phones and tablets (December 18, 2026, fourth publish). Loads after hero-20261218.css.
+   Closer to the desktop layout: things sit side by side wherever they fit, with tighter type and spacing,
+   so the page is shorter. Desktop (1024px and wider) is unchanged. */
+
+@media (max-width:1023.98px){
+  /* Tighter sections and headings. */
+  main > section.section-wb{padding-top:44px;padding-bottom:44px}
+  main > section.section-wb .mt-12,main > section.section-wb .mt-14{margin-top:28px}
+  main > section.section-wb .h2-wb{font-size:30px;line-height:1.14}
+  main > section.section-wb .h2-wb.mt-5{margin-top:14px}
+  main > section.section-wb .lede{font-size:16.5px;line-height:1.6}
+  main > section.section-wb .lede.mt-6{margin-top:14px}
+
+  /* Case study: the three numbers in one row, as on desktop. */
+  #results dl{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+  #results dl>div{border-bottom-width:0;padding:18px 12px 18px 0}
+  #results dl>div+div{border-left:1px solid var(--line);padding-left:12px}
+  #results dl>div:last-child{padding-right:0}
+  #results .mono-label{font-size:11px;letter-spacing:.04em;line-height:1.35;min-height:30px}
+  #results .stat-num{font-size:34px;margin-top:10px}
+  #results dd.mt-4:not(.stat-num){margin-top:10px;font-size:13px;line-height:1.5}
+  #results dl+p{margin-top:16px;font-size:13.5px}
+
+  /* About: a small photo beside your name and bio, instead of a full width photo. */
+  #about .container-wb{display:block}
+  #about .container-wb>img{float:left;width:112px;max-width:112px;margin:4px 18px 10px 0}
+  #about .container-wb>div{display:block}
+  #about .container-wb>div>.h2-wb{margin-top:8px}
+  #about .container-wb::after{content:"";display:table;clear:both}
+  #about .mt-6.space-y-4{font-size:15px;line-height:1.65;clear:both;padding-top:4px}
+  #about p.mt-8{margin-top:18px}
+
+  /* How it works: the four points two by two. */
+  #architecture ul.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #architecture ul.grid>li{padding:16px 14px}
+  #architecture ul.grid h3{font-size:15px;line-height:1.3}
+  #architecture ul.grid p{font-size:13.5px;line-height:1.55;margin-top:8px}
+
+  /* Packages: the three packages side by side in a row you swipe, with the next one peeking in. */
+  #packages ul.grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;scrollbar-width:none}
+  #packages ul.grid::-webkit-scrollbar{display:none}
+  #packages ul.grid>li{flex:0 0 80%;scroll-snap-align:start;padding:20px}
+  #packages ul.grid>li .text-\[44px\]{font-size:38px}
+
+  /* Monthly support: tighter rows. */
+  #packages .mt-14.grid{gap:20px}
+  #packages .mt-14.grid p.mt-6{margin-top:12px}
+  #packages dl>div{padding-top:16px;padding-bottom:16px}
+  #packages dl dd.mt-3{margin-top:6px}
+
+  /* Setup: the four steps two by two. */
+  #deployment ol.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #deployment ol.grid>li{padding:20px 14px 20px 0}
+  #deployment ol.grid>li:nth-child(even){border-left:1px solid var(--line);padding:20px 0 20px 14px}
+  #deployment ol.grid>li>span[aria-hidden]{position:static;display:block;margin-bottom:12px}
+  #deployment ol.grid h3{font-size:19px}
+  #deployment ol.grid p{font-size:13.5px;line-height:1.55;margin-top:8px}
+}
+
+/* Tablets have room for the packages side by side without swiping. */
+@media (min-width:768px) and (max-width:1023.98px){
+  #packages ul.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
+  #deployment ol.grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #deployment ol.grid>li:nth-child(n+2){border-left:1px solid var(--line);padding:20px 0 20px 14px}
+}
