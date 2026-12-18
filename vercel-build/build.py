@@ -1,10 +1,11 @@
 """Vercel build for washborne.com, December 18, 2026, fourth publish.
 
 Copies the live site exactly as it is, then swaps in the changed and new files from the GitHub master copy at
-commit ffed73f93dc49e9f6f367cc664e58b8a597780d4, and writes everything to dist/. The change: on phones and tablets the homepage
-looks closer to desktop. The case study numbers sit in one row, a small photo sits beside the bio, the four points
-and the setup steps sit two by two, the packages sit side by side in a row you swipe, and type and spacing are
-tighter (public/assets/phone-20261218.css, loaded by the homepage only). Desktop is unchanged.
+commit 7b0f9442710c72c9918dee34a6a550aa064e44c8, and writes everything to dist/. Two changes:
+  1. On phones and tablets the homepage looks closer to desktop. The case study numbers sit in one row, a small photo
+     sits beside the bio, the four points and the setup steps sit two by two, the packages sit side by side in a row
+     you swipe, and type and spacing are tighter (public/assets/phone-20261218.css, homepage only). Desktop is unchanged.
+  2. Every page says color-scheme "only light", so phones in dark mode no longer darken the light design.
 
 Safety: the build stops, and nothing is published, if any live file differs from the copy these changes were made
 from, if any file from GitHub differs from the tested copy, or if any download fails.
@@ -18,7 +19,7 @@ import urllib.error
 import urllib.request
 
 BASE = 'https://www.washborne.com'
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/ffed73f93dc49e9f6f367cc664e58b8a597780d4/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/7b0f9442710c72c9918dee34a6a550aa064e44c8/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 
 PAGES = {'index.html': '/', 'compare.html': '/compare', 'why-it-matters.html': '/why-it-matters',
@@ -49,7 +50,13 @@ EXPECTED = {
 
 # The changed and new files, as tested.
 NEW = {
-    'index.html': '2808a240834b2578238d3d3e8b49360e941a65e9a738c1edbe42c9d4b19a74f0',
+    'index.html': 'c30274ddf794b2d86c6894ba166a8e666786fae378696813d35c24d48eec9f0c',
+    'compare.html': '2e0c599c3b62a08f7a35944b9dc8e75b059a70ae091109d614d548505ccc53c8',
+    'why-it-matters.html': 'aebd013de0a7b1f40c46cbee515cc2896bdb64ce1946be4b81236234e1508730',
+    'security.html': '73c726877ab1646d0291e4577e1b57b0fdcda326c75145de67adf68e04c65f7e',
+    'privacy.html': '3f35701f0ce9464b337fcdd7428af4fc6357b1ed7ef7e2865c2d4d8bc5ee3123',
+    'terms.html': 'e48114cf8a8578eb082ac716ed941d349470de6fe04c3524a533353b5b956b7c',
+    '404.html': '86e2b0435167540cef5a5864168f5559fac9d7ee738b73450a1a52fbe0a84e2c',
     'assets/phone-20261218.css': 'cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78',
 }
 

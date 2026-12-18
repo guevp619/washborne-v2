@@ -40,3 +40,4 @@ The fourth publish that day made the homepage on phones and tablets look closer 
 * The four points under How it works and the four setup steps sit two by two (four across on tablets).
 * The packages sit side by side in a row you swipe on phones, with the next one peeking in, and three across on tablets.
 * Headings, intros and the gaps between sections are smaller, so the page is about a fifth shorter on a phone.
+* Every page now tells phones to keep the light design. Without it, Chrome on phones set to dark mode recolored the whole site dark.
