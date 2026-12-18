@@ -42,7 +42,7 @@ The fourth publish that day made the homepage on phones and tablets look closer 
 * Headings, intros and the gaps between sections are smaller, so the page is about a fifth shorter on a phone.
 * Every page now tells phones to keep the light design. Without it, Chrome on phones set to dark mode recolored the whole site dark.
 
-## Technical council review changes (branch site-review-toward-10, not yet published)
+## Fifth publish, December 18, 2026: technical council review changes (live)
 
 Built on master after the fourth publish, which is also not live yet (washborne.com still serves commit fa3cb43).
 
