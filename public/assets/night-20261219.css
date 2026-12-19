@@ -1,0 +1,16 @@
+/* Washborne homepage, night shift (December 19, 2026, sixth publish). Loads after review-20261218.css. */
+/* Hero: the line under the headline. On phones and tablets the hero is reordered, so it keeps the headline's place. */
+.hero-late{font-family:Newsreader Variable,Newsreader,Georgia,serif;font-size:24px;line-height:1.25;color:var(--brass);margin-top:18px;max-width:30ch}
+@media (min-width:640px){.hero-late{font-size:28px}}
+@media (min-width:1024px){.hero-late{font-size:30px;margin-top:20px}}
+@media (max-width:1023.98px){.hero-text>.hero-late{order:2}}
+
+/* After hours: the three night jobs stacked on phones, side by side from 640px. */
+#night-shift ul.grid{grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){#night-shift ul.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1023.98px){
+  #night-shift ul.grid>li{padding:18px 16px}
+  #night-shift ul.grid h3{font-size:20px}
+  #night-shift ul.grid p.mt-3{margin-top:8px;font-size:14.5px;line-height:1.55}
+  #night-shift p.mt-8{margin-top:20px}
+}
