@@ -106,9 +106,20 @@ Built on the seventh publish, on branch eighth-publish-accuracy-fixes, and merge
 
 ## Ninth publish, December 20, 2026: support terms (preview)
 
-Built on the eighth publish, on branch ninth-publish-support-terms. The build files in vercel-build are pinned to commit 9a15fd4. Only index.html changed.
+Built on the eighth publish, on branch ninth-publish-support-terms. The build files in vercel-build are pinned to commit 105d9ed. Changed: index.html, security.html, terms.html and sitemap.xml.
 
 * Support: only the first month is required, for every package, while the system settles in and the firm's team learns it. After that, support runs month to month and the firm may stop at the end of any month, with no notice period. The 12 month minimum and the 30 days' notice are gone.
 * The firm's own IT department or another qualified provider is welcome to take over, using the written documentation handed over at installation. The site recommends staying with Washborne but says the firm is never locked in.
 * Pricing: the Pilot card says $10,000 to start: installation and the first month of support. The details row is Cost to start a Pilot, $10,000. The $21,000 first year figure is gone.
 * FAQ: Can we keep using the system if we cancel monthly support? is now Are we locked into monthly support?, answered with the terms above.
+
+Council changes, same publish, so firms feel they are not locked into anything. Paul confirmed: the firm holds every administrator password, encryption recovery key and account from installation day; the written support agreement matches the site (or will before going live); a firm stops support with one email to office@washborne.com before the month ends; the 30-minute call is free.
+
+* Hero price line: Pilot installations from $9,000, including hardware. Only the first month of support is required.
+* Packages intro adds: After the first month, you choose who supports it. The Firmwide and High-Volume Review cards add: To start: installation and the first month of support, both in your written quote. The Pilot card says installation, plus support at $1,000 a month.
+* Support heading: One monthly fee. No annual commitment. The Monthly support row says every package has the same terms, one email to stop, no notice period. If you stop support says the firm keeps every password and key and its provider can take over right away.
+* The fee lines under How it works and in Do we own the computer? say month to month after the first month. The ChatGPT FAQ no longer says support comes with every setup. The structured data no longer calls support a retainer.
+* Technical details for IT teams has a new Keys and passwords row. What if Paul is unavailable? mentions the passwords and keys. The FAQ Are we locked into monthly support? now sits right after Do we own the computer?
+* Contact: The call is free and commits you to nothing, and nothing is ordered until you approve a written quote.
+* Security overview (updated December 20, 2026): firm holds the passwords and keys; month to month after the first month. Terms (effective December 20, 2026): the standard agreement uses the support terms on the site. Sitemap dates for security and terms are December 20, 2026.
+* Not changed: the Compare page, at Paul's earlier request. Still open from the council: whether a firm can come back after stopping, notice before a price rise, and whether chat history can be exported.
