@@ -92,3 +92,14 @@ From the copy council run the same evening. The Compare page was left as it was,
 * Heppner links to the court's memorandum on CourtListener. Links checked December 18 and 19, 2026: the court order on nycourts.gov sits behind a bot check and was last opened December 18.
 * Every contact button says Request a call, with Request a 30-minute call on the homepage and in the contact headings, except on Compare, which was skipped. The security page has one title, the form button says Compose request email, and its note says to write to office@washborne.com if no email app opens.
 * To come: a Calendly booking link.
+
+## Eighth publish, December 20, 2026: accuracy fixes (preview, not live yet)
+
+Built on the seventh publish, on branch eighth-publish-accuracy-fixes. It went out as a preview only. washborne.com keeps serving the seventh publish until Paul approves this one.
+
+* Demo: the insurance defense caption now says its answers are written in advance, like the tax law caption, and the caption shown without JavaScript says so too. The homepage loads public/assets/chat-demo-20261220.js instead of chat-demo-20261219.js, because files in assets are cached for a year.
+* High-Volume Review says For larger firms, or very large document sets. It no longer says big document sets are reviewed overnight, since the After hours section says overnight work is in development and not part of any package.
+* Contact: the intro says the form drafts an email for you to send, and the note about the email draft now sits above the form fields instead of under the button.
+* Pricing: the Pilot card adds $21,000 the first year, with the required 12 months of support, and the hero price line adds plus monthly support.
+* The sitemap date for the homepage is December 20, 2026.
+* Still open: a Calendly booking link for the Request a call buttons, and whether Pilot users each get their own login with access by matter.
