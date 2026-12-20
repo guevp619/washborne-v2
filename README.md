@@ -104,9 +104,9 @@ Built on the seventh publish, on branch eighth-publish-accuracy-fixes, and merge
 * The sitemap date for the homepage is December 20, 2026.
 * Still open: a Calendly booking link for the Request a call buttons, and whether Pilot users each get their own login with access by matter.
 
-## Ninth publish, December 20, 2026: support terms (preview)
+## Ninth publish, December 20, 2026: support terms (live)
 
-Built on the eighth publish, on branch ninth-publish-support-terms. The build files in vercel-build are pinned to commit 105d9ed. Changed: index.html, security.html, terms.html and sitemap.xml.
+Built on the eighth publish, on branch ninth-publish-support-terms, and merged into main. It went out as a preview first, and Paul approved it. Published to washborne.com on December 20, 2026 at about 5:45 AM Eastern, from the build files in vercel-build, pinned to commit 105d9ed. The live homepage, security, terms and sitemap were checked byte for byte against the tested copy. Changed: index.html, security.html, terms.html and sitemap.xml.
 
 * Support: only the first month is required, for every package, while the system settles in and the firm's team learns it. After that, support runs month to month and the firm may stop at the end of any month, with no notice period. The 12 month minimum and the 30 days' notice are gone.
 * The firm's own IT department or another qualified provider is welcome to take over, using the written documentation handed over at installation. The site recommends staying with Washborne but says the firm is never locked in.
