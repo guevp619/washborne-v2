@@ -75,3 +75,20 @@ On branch tax-law-demo, built on the sixth publish. washborne.com does not chang
 * Who it is for: the site says New York City wherever it describes its audience. That covers the label above the headline, page titles, search descriptions, the About bio, the privacy page and the search data, where areaServed is now New York City. The FAQ answer to Who is Washborne for? says law firms of any size and practice area in New York City, names tax, insurance defense, real estate, family law and litigation practices, and keeps independent financial advisors second. References to New York State law and courts, and the office address, are unchanged.
 * New share image og-washborne-private-ai-v4.png, the same as v3 but saying NEW YORK CITY, used on every page with matching alt text. The privacy page is effective December 19, 2026. Sitemap dates for the homepage, why-it-matters and privacy are December 19, 2026.
 * The tax sample follows real IRS procedure: Form 4564 information document requests, Letter 525 (the 30-day letter) with Form 4549 and Form 886-A, the 20% accuracy-related penalty under IRC 6662, Schedule C line numbers for 2023, and a small case request to Appeals when the tax and penalty for the period are $25,000 or less (Publication 5). Every name, date and amount in it is fictional.
+
+## Council fixes, December 19, 2026 (same preview, not live yet)
+
+From the copy council run the same evening. The Compare page was left as it was, at Paul's request.
+
+* The line It stays late so you don't have to is off the homepage until the night shift is built. The After hours section is marked In development and describes the night shift in the future tense, not yet part of any package.
+* Support is from $1,000 a month: $1,000 for a Pilot, and quoted with the hardware for Firmwide and High-Volume Review.
+* Plans, not a track record: We plan a Pilot for one to three weeks, and the offline answer describes the firm's two choices.
+* Grammar fixes on the privacy and terms pages. Terms is effective December 19, 2026 and also names Apple, Mac Studio, LM Studio, Ollama and AnythingLLM as trademarks.
+* Advisors: the FAQ is Questions lawyers and advisors ask, with a new answer for financial advisors. The form asks for Number of attorneys or advisors, and the privacy page covers legal and financial professionals.
+* The AI use policy draft is now a template for the firm's lawyers or compliance team to adapt, and says it is not legal advice.
+* Remote support: the FAQ, the security page and the IT details say the firm opens outbound access for a session and it is closed afterward.
+* The IT details name the models (open-weight, such as Qwen, Gemma and Llama) and the files (Word, PDF, text and exported email, with text recognition for scanned pages).
+* Warranty: hardware is repaired under the manufacturer's warranty while it lasts, and quoted after that.
+* Heppner links to the court's memorandum on CourtListener. Links checked December 18 and 19, 2026: the court order on nycourts.gov sits behind a bot check and was last opened December 18.
+* Every contact button says Request a call, with Request a 30-minute call on the homepage and in the contact headings, except on Compare, which was skipped. The security page has one title, the form button says Compose request email, and its note says to write to office@washborne.com if no email app opens.
+* To come: a Calendly booking link.
