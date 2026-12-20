@@ -3,7 +3,7 @@
 Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 6183e2bb39df131921b946911e8d45a6944e9d50
 (branch tax-law-demo), checks each one against the tested copy, and writes them to dist/. Built on the sixth publish
 (night shift). Changes from it: the tax law demo (index.html, new assets/chat-demo-20261219.js and
-assets/demo-20261219.css) New York City wording on every page with the new og-washborne-private-ai-v4.png, and the council fixes
+assets/demo-20261219.css), New York City wording on every page with the new og-washborne-private-ai-v4.png, and the council fixes
 (the Compare page keeps its New York City wording only).
 Stops, and nothing is published, if any download fails or any file differs.
 """
