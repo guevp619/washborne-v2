@@ -103,3 +103,12 @@ Built on the seventh publish, on branch eighth-publish-accuracy-fixes, and merge
 * Pricing: the Pilot card adds $21,000 the first year, with the required 12 months of support, and the hero price line adds plus monthly support.
 * The sitemap date for the homepage is December 20, 2026.
 * Still open: a Calendly booking link for the Request a call buttons, and whether Pilot users each get their own login with access by matter.
+
+## Ninth publish, December 20, 2026: support terms (preview)
+
+Built on the eighth publish, on branch ninth-publish-support-terms. The build files in vercel-build are pinned to commit 9a15fd4. Only index.html changed.
+
+* Support: only the first month is required, for every package, while the system settles in and the firm's team learns it. After that, support runs month to month and the firm may stop at the end of any month, with no notice period. The 12 month minimum and the 30 days' notice are gone.
+* The firm's own IT department or another qualified provider is welcome to take over, using the written documentation handed over at installation. The site recommends staying with Washborne but says the firm is never locked in.
+* Pricing: the Pilot card says $10,000 to start: installation and the first month of support. The details row is Cost to start a Pilot, $10,000. The $21,000 first year figure is gone.
+* FAQ: Can we keep using the system if we cancel monthly support? is now Are we locked into monthly support?, answered with the terms above.

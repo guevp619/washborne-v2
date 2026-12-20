@@ -1,15 +1,14 @@
-"""Vercel build for washborne.com, December 20, 2026, eighth publish: accuracy fixes. Published as a preview first.
+"""Vercel build for washborne.com, December 20, 2026, ninth publish: support terms. Published as a preview first.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit fa077794c1c47425c08edae02eee99772aaf9a6e
-(branch eighth-publish-accuracy-fixes), checks each one against the tested copy, and writes them to dist/. Built on the seventh
-publish (tax law demo). Changes from it: index.html (insurance defense caption, High-Volume Review wording, contact
-form note, Pilot first-year cost, hero price line), the new assets/chat-demo-20261220.js, and the homepage date in
-sitemap.xml.
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 9a15fd458b795a474327942a68fb526a39e60f26
+(branch ninth-publish-support-terms), checks each one against the tested copy, and writes them to dist/. Built on the eighth
+publish (accuracy fixes). Changes from it: index.html only (support terms: the first month of support is required, then
+month to month; the firm's own IT department or another provider is welcome to take over; the Pilot costs $10,000 to start).
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/fa077794c1c47425c08edae02eee99772aaf9a6e/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/9a15fd458b795a474327942a68fb526a39e60f26/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "635a94550ffa57115f2eadf67607d44abecbf81a733bd0fa6978d2fb39865d28",
@@ -44,7 +43,7 @@ FILES = {
  "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "c6581794e3f9d209b0292f7ddfee731703a91265b65aaa3db3cebf58b6674d37",
+ "index.html": "6c67a35098bbe2df26dbcf1b38c6993225068a8f49d0c860cbb8d8c008f2739a",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
