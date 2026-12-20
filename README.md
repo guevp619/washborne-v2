@@ -55,17 +55,17 @@ Built on master after the fourth publish, which is also not live yet (washborne.
 * Bio, FAQ (2 rewritten answers, 7 new questions), consultation contact section, legal page qualifications and source links, comparison fixes, security wording, grammar list.
 * New stylesheet public/assets/review-20261218.css (homepage only) for the new elements.
 
-## Sixth publish, December 19, 2026: night shift on the homepage (live)
+## Sixth publish, December 19, 2026: night shift on the homepage
 
-Published from commit 5d2bd88 on branch sixth-publish-night-shift, which was never merged into main. This branch includes it.
+Published from commit 5d2bd88 on branch sixth-publish-night-shift. Main now includes it.
 
 * The line It stays late so you don't have to sits under the headline.
 * An After hours section before Packages lists three night jobs: new files added to search, summaries and timelines, and a second look at dates.
 * New stylesheet public/assets/night-20261219.css (homepage only). The sitemap date for the homepage is December 19, 2026.
 
-## Seventh change, December 19, 2026: tax law demo (preview, not live yet)
+## Seventh publish, December 19, 2026: tax law demo (live)
 
-On branch tax-law-demo, built on the sixth publish. washborne.com does not change until this is published.
+Built on the sixth publish and merged into main. Published to washborne.com on December 19, 2026 at about 9:42 PM Eastern, from the build files in vercel-build, pinned to commit 6183e2b. Every page and asset served live was checked byte for byte against the tested copy.
 
 * The demo at the top of the homepage has two tabs. Tax law opens first, with a fictional IRS audit file: 41 sample emails, IRS letters and a 2023 Form 1040. Insurance defense is the second tab, made from the example that sat in its own section under the hero. That section is gone, and old links to #example-insurance open the tab.
 * The special education (IEP and CSE) sample is retired. The Rosenberg case study is unchanged.
@@ -76,7 +76,7 @@ On branch tax-law-demo, built on the sixth publish. washborne.com does not chang
 * New share image og-washborne-private-ai-v4.png, the same as v3 but saying NEW YORK CITY, used on every page with matching alt text. The privacy page is effective December 19, 2026. Sitemap dates for the homepage, why-it-matters and privacy are December 19, 2026.
 * The tax sample follows real IRS procedure: Form 4564 information document requests, Letter 525 (the 30-day letter) with Form 4549 and Form 886-A, the 20% accuracy-related penalty under IRC 6662, Schedule C line numbers for 2023, and a small case request to Appeals when the tax and penalty for the period are $25,000 or less (Publication 5). Every name, date and amount in it is fictional.
 
-## Council fixes, December 19, 2026 (same preview, not live yet)
+## Council fixes, December 19, 2026 (live, same publish)
 
 From the copy council run the same evening. The Compare page was left as it was, at Paul's request.
 
