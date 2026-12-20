@@ -123,3 +123,10 @@ Council changes, same publish, so firms feel they are not locked into anything. 
 * Contact: The call is free and commits you to nothing, and nothing is ordered until you approve a written quote.
 * Security overview (updated December 20, 2026): firm holds the passwords and keys; month to month after the first month. Terms (effective December 20, 2026): the standard agreement uses the support terms on the site. Sitemap dates for security and terms are December 20, 2026.
 * Not changed: the Compare page, at Paul's earlier request. Still open from the council: whether a firm can come back after stopping, notice before a price rise, and whether chat history can be exported.
+
+## Tenth publish, December 20, 2026: update wording (live)
+
+Built on the ninth publish, on branch tenth-publish-update-wording, and merged into main. Paul asked for it to go straight to washborne.com without a preview. Published on December 20, 2026 at about 6:15 AM Eastern, from the build files in vercel-build, pinned to commit 1a77420. The live homepage and security page were checked byte for byte against the tested copy.
+
+* The site no longer says the computer can be fully offline or never connects out. Apple's macOS security updates need a short connection to Apple's servers, which the firm opens and closes. AI software and models still update on verified media or through short update windows to approved sources.
+* Changed: the Updates row in Technical details for IT teams, the FAQ answer to Does it have to stay offline?, and the Updates section of the security overview. The Washborne support agreement drafted the same day uses the same wording.

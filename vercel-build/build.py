@@ -1,14 +1,14 @@
-"""Vercel build for washborne.com, December 20, 2026, ninth publish: support terms. Published as a preview first.
+"""Vercel build for washborne.com, December 20, 2026, tenth publish: update wording. Published straight to production at Paul's request.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 105d9ed19c443d15e78171aec6119cac25d7bff9
-(branch ninth-publish-support-terms), checks each one against the tested copy, and writes them to dist/. Built on the eighth
-publish (accuracy fixes). Changes from it: index.html, security.html, terms.html and sitemap.xml (support terms: the first month of support is
-required, then month to month, stopped with one email; the firm holds every password and key; own IT welcome; free call).
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 1a77420de4bce18419c2b8d827ab7902bb9140d5
+(branch tenth-publish-update-wording), checks each one against the tested copy, and writes them to dist/. Built on the ninth
+publish (support terms). Changes from it: index.html and security.html (Apple's macOS security updates need a short
+connection to Apple; AI software and models update on verified media or through short update windows).
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/105d9ed19c443d15e78171aec6119cac25d7bff9/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/1a77420de4bce18419c2b8d827ab7902bb9140d5/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "635a94550ffa57115f2eadf67607d44abecbf81a733bd0fa6978d2fb39865d28",
@@ -43,7 +43,7 @@ FILES = {
  "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "de669fd48d86e4bbd5dd6feef9b6bc9910fe844fe7e227ad34f7b2a1c37f5397",
+ "index.html": "10913bf5c1143dd1a1e8a334e3b1ed99f568224ce8e422925bc5a99f8f6e8ac6",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
@@ -51,7 +51,7 @@ FILES = {
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
  "privacy.html": "7008c6154e00263118df87bbbad00a3dcf00f08bd403080977a3f3fddcd1d967",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "485ca0a42800377f08bbbed0d8e09b97a605967d30f58cf5d01f2f39352b16f2",
+ "security.html": "0625e7e3ba20d776914996765b1f4d48e64deaa96ed5f99c6a5f5bb65b3a917d",
  "sitemap.xml": "57f1fbf795e54fa6797d8e521ba8c613ae7a19a2d7d9d87cc31dc7b74ee9442b",
  "terms.html": "5d316e94672a823653a5daef562d3e5c0667c781867d9286c7216d705d7481a6",
  "why-it-matters.html": "c7dc589d079cd91b113c9276c0fb4b1a8e4985c9e334a51388ed10e2dba3a0b1"
