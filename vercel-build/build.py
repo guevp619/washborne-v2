@@ -1,18 +1,18 @@
 """Vercel build for washborne.com, December 20, 2026, eleventh publish: Calendly booking link. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit b3f36dc9a14dc0e27f9d51a18e5de279435c5b9c
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 8d78d8eb0ed4626a73f39992ff64b7929871f7d8
 (branch eleventh-publish-calendly), checks each one against the tested copy, and writes them to dist/. Built on the tenth
-publish (update wording). Changes from it: every Book a call button opens calendly.com/paulguevara/30min in a new tab
+publish (update wording). Changes from it: every Book a call button opens calendly.com/office-washborne/30min in a new tab
 (index, why-it-matters, security, privacy, terms and 404; Compare is unchanged at Paul's earlier request), the contact
 section adds Choose a time, and the privacy page names Calendly (effective December 20, 2026). Sitemap date for privacy.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/b3f36dc9a14dc0e27f9d51a18e5de279435c5b9c/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/8d78d8eb0ed4626a73f39992ff64b7929871f7d8/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
- "404.html": "da179f31cb5e73fda2b7ddbe4bf38eff5bb3efd519cfdf4f42c2cbb9bea9c813",
+ "404.html": "380b70cdb7494ee9e3206537539ce637f3cc7496814d1f4392a60cede13ce118",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
@@ -44,18 +44,18 @@ FILES = {
  "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "ae14e90d68268b9f31285b3a3f19ebd9a48724fe393f4f444030f40d12f5ce73",
+ "index.html": "d2f37651a8fadf5ed1bec5e800c7b1fb81c198bd9ca776022e02e7ef5f7bd618",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "privacy.html": "4b5f8b73fbf06a2fa82d1a5b3db6d7eb08da0441b9b3918f8397a364e6b22b83",
+ "privacy.html": "f652d666ae6cab94cc0ecdd0bddc40a33dc4bb1687f8dd911e122549c2f250a9",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "845e7d9da06d2039b0a36d36310613c450e3284b0cec6cbee343e3be8e513e0d",
+ "security.html": "843ddc098f0440c7793197111f4438bbbca9bed1d5a817ba9c8963369c1f9474",
  "sitemap.xml": "8184311018af7f7db4dd9ccb1df423db25f78073f89662e7d3cbe745b488ad3f",
- "terms.html": "03bfa6a01e6c34a163f887a6a94590c098a2140bb001fa521a60854903015f34",
- "why-it-matters.html": "b3f32a9f0a1e02b10c85c472f6e2a22a3f0d511d355ca458dc072fcbc3b42f96"
+ "terms.html": "836c85ac3558cbe0e370a637e027b014d72622a649b2ed69e92552cebdede554",
+ "why-it-matters.html": "bce2c99ccda87fff91e2edd79659e9a877840a467b21385c840aaa7162f943b8"
 }
 
 
