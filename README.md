@@ -130,3 +130,13 @@ Built on the ninth publish, on branch tenth-publish-update-wording, and merged i
 
 * The site no longer says the computer can be fully offline or never connects out. Apple's macOS security updates need a short connection to Apple's servers, which the firm opens and closes. AI software and models still update on verified media or through short update windows to approved sources.
 * Changed: the Updates row in Technical details for IT teams, the FAQ answer to Does it have to stay offline?, and the Updates section of the security overview. The Washborne support agreement drafted the same day uses the same wording.
+
+## Eleventh publish, December 20, 2026: Calendly booking link (preview only, not live)
+
+Built on the tenth publish, on branch eleventh-publish-calendly. A preview was built from the files in vercel-build, pinned to commit b3f36dc, and checked in a browser at desktop and phone sizes. It is not on washborne.com. It waits for two things: Paul's approval, and his Calendly page working. On December 20, 2026 at about 6:30 PM Eastern, calendly.com/paulguevara/30min showed "This calendar is currently unavailable." Calendly's help center says that means Calendly lost access to the connected calendar, and the fix is to reconnect it in Calendly's calendar settings.
+
+* Every Request a call button says Book a call and opens calendly.com/paulguevara/30min in a new tab. Screen readers also hear "opens Calendly in a new tab." This covers the header, the phone menu, the homepage hero (Book a 30-minute call) and the closing button on why-it-matters, on the homepage, why-it-matters, security, privacy, terms and the 404 page.
+* Compare is unchanged, at Paul's earlier request. Its buttons still go to the contact section.
+* Contact section: the heading is Book a 30-minute call. A Choose a time button opens Calendly, and the note under it says the form still drafts an email for anyone who prefers that. The form itself is unchanged.
+* Privacy (effective December 20, 2026): a new Calls you book item names Calendly and links to its privacy notice. Calendly is listed as the scheduling provider, and the request to leave out confidential details now covers call bookings. Sitemap date for privacy is December 20, 2026.
+* The site still loads no outside scripts. Calendly is a plain link, not an embed, so the privacy line about tracking scripts stays true.
