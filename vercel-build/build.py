@@ -1,15 +1,15 @@
-"""Vercel build for washborne.com, December 19, 2026, seventh publish: tax law demo, New York City wording, council fixes. Published as a preview first.
+"""Vercel build for washborne.com, December 20, 2026, eighth publish: accuracy fixes. Published as a preview first.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 6183e2bb39df131921b946911e8d45a6944e9d50
-(branch tax-law-demo), checks each one against the tested copy, and writes them to dist/. Built on the sixth publish
-(night shift). Changes from it: the tax law demo (index.html, new assets/chat-demo-20261219.js and
-assets/demo-20261219.css), New York City wording on every page with the new og-washborne-private-ai-v4.png, and the council fixes
-(the Compare page keeps its New York City wording only).
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit fa077794c1c47425c08edae02eee99772aaf9a6e
+(branch eighth-publish-accuracy-fixes), checks each one against the tested copy, and writes them to dist/. Built on the seventh
+publish (tax law demo). Changes from it: index.html (insurance defense caption, High-Volume Review wording, contact
+form note, Pilot first-year cost, hero price line), the new assets/chat-demo-20261220.js, and the homepage date in
+sitemap.xml.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/6183e2bb39df131921b946911e8d45a6944e9d50/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/fa077794c1c47425c08edae02eee99772aaf9a6e/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "635a94550ffa57115f2eadf67607d44abecbf81a733bd0fa6978d2fb39865d28",
@@ -17,6 +17,7 @@ FILES = {
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
  "assets/chat-demo-20261219.js": "7d063c068c1b0613d606096087e9d55e8158b1f1374821c25a49a5661f5ae2be",
+ "assets/chat-demo-20261220.js": "a2dca25d0dd0eea3f90484edd09245afb5397488c4fa304a456c1f47552c23bb",
  "assets/client-DOa4l0hG.js": "008c1f5fa1333cbc8d8f9db9c3de1c0ff537bef625e926446e58b0a6d4394e6b",
  "assets/client-wb-20261217.css": "01b6e9d923e7d3528a4fb3a4ee0e8c8b31c5b2156ea0608c81234de641757f32",
  "assets/demo-20261219.css": "ab82d893ed80732f3edb8179107b19a889e3001c2f558296eab55a215a00250b",
@@ -43,7 +44,7 @@ FILES = {
  "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "46ff6b41850f563812703aed9f310bfcb0eefa96c317d9ceae5ac56d0ea72eb8",
+ "index.html": "c6581794e3f9d209b0292f7ddfee731703a91265b65aaa3db3cebf58b6674d37",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
@@ -52,7 +53,7 @@ FILES = {
  "privacy.html": "7008c6154e00263118df87bbbad00a3dcf00f08bd403080977a3f3fddcd1d967",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
  "security.html": "aafafab2e8f3ead4aa5673afd31416e902b462a7a2e390c3a7c5a60d867a0965",
- "sitemap.xml": "8ef0ecc1dfa368bd6a85f7d8c5754e2fc470d0289e1b937982cd257384fffcf7",
+ "sitemap.xml": "c7a199af2e02d21a2cc01cf919cb49185d4e11dd5941f954c4f8fd26c8064bb9",
  "terms.html": "464f29bd9de8055d041b56fab53247eff2b5c5a086a6e6f990a762fc1bd11c5b",
  "why-it-matters.html": "c7dc589d079cd91b113c9276c0fb4b1a8e4985c9e334a51388ed10e2dba3a0b1"
 }
