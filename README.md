@@ -152,3 +152,18 @@ Built on the eleventh publish, on branch review-quick-fixes. The preview is buil
 * New page /case-study (case-study.html): How a Manhattan law firm reviewed about 36,000 messages with local AI. Same figures and attribution as the homepage (about 30,000 texts and 6,000 emails; 5 factual corrections and 3 financial discrepancies flagged; work done by Paul Guevara at the Law Offices of Neal H. Rosenberg, shared with the firm's permission), plus a note that the counts describe this engagement only. Linked from the homepage case study (Read the full case study) and from the footer on every page except Compare, which is unchanged at Paul's earlier request.
 * Sitemap adds /case-study. Homepage date December 21, 2026.
 * Not changed: pricing and support terms, the headline, the booking path.
+
+The twelfth publish is live on washborne.com: /case-study was serving on December 21, 2026 (Vercel production deploy dpl_2rc6CyhBw8KYZfoaoizQmQdezUNF).
+
+## Thirteenth publish, December 21, 2026: the firm buys its hardware (preview only, not live)
+
+Built on the twelfth publish, on branch thirteenth-publish-firm-buys-hardware. The preview is built from the files in vercel-build, pinned to commit e7fa0c9. Production only after Paul approves.
+
+* The firm buys the computer directly, in its own name, to a written specification from Washborne. Washborne no longer resells hardware. This applies to every package.
+* Pilot: $5,500 installation, plus support at $1,000 a month. $6,500 to start: installation and the first month of support, with the Mac bought separately from Apple. The structured data price is 5500.
+* Pilot hardware: Apple Mac Studio with M5 Max, 64GB memory and 1TB storage (an Apple standard configuration). Optional upgrade: M5 Ultra with 96GB memory. It replaces Optional extra memory for large files, billed at cost.
+* Firmwide and High-Volume Review: custom quote for installation, plus support from $1,000 a month; the firm buys the hardware separately.
+* Do we own the computer?, the Hardware row in Technical details for IT teams, and the note under the packages say the firm buys the hardware directly.
+* Footer on every page except Compare: Washborne Inc. provides private AI setup and technical support. Terms: Washborne specifies, installs, and supports AI hardware that your firm buys (effective December 21, 2026). Privacy: Who we are no longer says Washborne provides hardware (effective December 21, 2026). Security: Your firm buys the computer directly and owns it (updated December 21, 2026).
+* Sitemap dates for why-it-matters, security, privacy and terms are December 21, 2026.
+* Not changed: Compare, at Paul's earlier request. Its footer still says Washborne provides AI hardware.
