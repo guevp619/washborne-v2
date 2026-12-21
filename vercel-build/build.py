@@ -1,15 +1,13 @@
-"""Vercel build for washborne.com, December 21, 2026, fifteenth publish: price cards name the installation fee. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 21, 2026, sixteenth publish: sales review. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 41fbf9aad28d694ae1b39139b1d6934f79ab66e5
-(branch fourteenth-publish-price-and-risks), checks each one against the tested copy, and writes them to dist/. Built on the
-fourteenth publish (Pilot price and consumer AI risks). Changes from it: the Pilot card says the $5,500 is a one-time
-installation fee and the computer is not included, then support at $1,000 a month; Firmwide and High-Volume Review cards say the same about their quoted
-installation fee; the pricing page and Cost to start a Pilot say installation fee.
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit a1580fff7ab17d09d3c0e6e5e55bfe4d2be1f5e5
+(branch sixteenth-publish-sales-review), checks each one against the tested copy, and writes them to dist/. Built on the fifteenth
+publish (installation fee wording). Changes: index.html, case-study.html, pricing.html, compare.html and the new assets/sales-20261221.css.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/41fbf9aad28d694ae1b39139b1d6934f79ab66e5/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/a1580fff7ab17d09d3c0e6e5e55bfe4d2be1f5e5/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "c2d7211c6c4502a9d4d989599e5b5d7bff1450ea15c69bf3d9c9a7124b074681",
@@ -41,17 +39,18 @@ FILES = {
  "assets/night-20261219.css": "4310c2ebe962071c997c49811a50ffad9d8cd77118e8ec48e95b496863d47500",
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
- "case-study.html": "ff9b2e041c8c3967a4e4e6875f9a02ce3160ae43b93f3ceee2e2d8af61fc29f3",
- "compare.html": "32e632594d7369af4de513ac9aacbd063d80e33c9d8e1b35aa704e0492b07575",
+ "assets/sales-20261221.css": "04a82c41fe8fd1ebc19355efd517a406fee60bcd3cf655ac7ed138dd68154d4e",
+ "case-study.html": "8c7d15b6f81b6d496167dde0fe19dabd7aaa04939bd871f96566e29a09da3313",
+ "compare.html": "8acdec2979924b1f023b2010a8c1f1290243193607bd93060bb7e0f8d3933c4a",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "8b380c78ae8f392e99c1ced9e1e114517d95fd0fb7b626ba5d2c478124f0cad0",
+ "index.html": "c973bfeeda801bc0697b228b6a2b489bbf1dd7bdea8cad5625085cd2f0d26767",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "c1fe121c4625b5c626f46fd6f48bf0ec45b1f52f5d6b846453d264dd66604d0d",
+ "pricing.html": "f5c3cb6a1c66d2d9b35b2cd62011faa957fe1196115894c2630d92ad15aaa1ae",
  "privacy.html": "cd22b73d139448aae99ef1d70327746d8c9495a65a02f18723d19bbe4dd9bd9a",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
  "security.html": "1fd78ab38e64ce87b50692cd620668ae12060618b4e19412e0ab5674d6d7a796",
