@@ -166,3 +166,12 @@ Built on the twelfth publish, on branch pricing-page. The preview is built from 
 * Same publish, added at Paul's request: the header and phone menu link Case study to /case-study and Pricing (was Packages) to /pricing, on every page except Compare. Every Book a call link carries utm_source=washborne.com, utm_medium=website and utm_content naming its page (home, pricing, case-study, security, privacy, terms, why-it-matters, 404), so Calendly's booking records show which page each call came from. No scripts are added. The privacy page says so and is effective December 21, 2026. Build pinned to the commit with these changes.
 
 The thirteenth publish (pricing page, menu, booking tags) went live on December 21, 2026 at about 9:55 AM Eastern (Vercel production deploy dpl_4LYMetNQsySj4y6rrTBgoWAfpbGe), after Paul approved the preview.
+
+## Fourteenth publish, December 21, 2026: Pilot price and consumer AI risks (preview only, not live)
+
+Built on the thirteenth publish (pricing page, menu and booking tags), on branch fourteenth-publish-price-and-risks. The preview is built from the files in vercel-build, pinned to commit b096fcb. Production only after Paul approves.
+
+* Restores the firm-buys-hardware changes from the earlier thirteenth publish (branch thirteenth-publish-firm-buys-hardware). The pricing page publish was built on the twelfth publish and overwrote them on the live site. Pilot: $5,500 installation, $6,500 to start, the firm buys the Mac directly from Apple; Pilot spec M5 Max, 64GB, 1TB, with an M5 Ultra 96GB upgrade; footer, terms and security wording.
+* The /pricing page now matches: $6,500 to start, totals of $6,500, $8,500 and $17,500 paid to Washborne, the Mac bought separately, and the footer.
+* New homepage section after the hero, What has already gone wrong with consumer AI: The New York Times v. OpenAI log orders, United States v. Heppner, Mata v. Avianca, then four points on what changes with private AI, including newer open-weight models when the license and the computer allow.
+* Why it matters adds the Mata sanctions, a second row (consumer AI chats in discovery, open-weight models keep improving, what private AI does not change) and four sources.

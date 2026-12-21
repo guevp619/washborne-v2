@@ -1,18 +1,21 @@
-"""Vercel build for washborne.com, December 21, 2026, thirteenth publish: pricing page, menu and booking tags. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 21, 2026, fourteenth publish: Pilot price and consumer AI risks. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit ab1d71a4ffaba950e779dbbde42706b06ccaa7b9
-(branch pricing-page), checks each one against the tested copy, and writes them to dist/. Built on the twelfth publish
-(review quick fixes). Changes from it: new /pricing page (Pricing and the Pilot), linked from the homepage Packages
-section and the footer; the menu's Case study and Pricing links open /case-study and /pricing; every Book a call link
-carries utm tags naming its page; privacy page says so (effective December 21, 2026). Compare unchanged. Sitemap adds /pricing.
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit b096fcb9eb4aa04d4016e4c0eda47c4a1bb87092
+(branch fourteenth-publish-price-and-risks), checks each one against the tested copy, and writes them to dist/. Built on the
+thirteenth publish (pricing page, menu and booking tags). Changes from it: restores the firm-buys-hardware changes from the
+earlier thirteenth publish (branch thirteenth-publish-firm-buys-hardware), which the pricing page publish overwrote: Pilot
+$5,500 installation, $6,500 to start, the firm buys the Mac directly from Apple, M5 Max 64GB 1TB spec with M5 Ultra 96GB
+upgrade, footer, terms and security wording. The /pricing page now matches. New homepage section after the hero: three
+consumer AI cases (NYT v. OpenAI logs, Heppner, Mata v. Avianca) and what private AI changes. Why it matters adds discovery,
+Mata v. Avianca, open-weight models, what private AI does not change, and four sources.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/ab1d71a4ffaba950e779dbbde42706b06ccaa7b9/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/b096fcb9eb4aa04d4016e4c0eda47c4a1bb87092/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
- "404.html": "4ca4a7d5cad821fb5d5fad8dafc53f4cb83450bf8c17d29772bd79c6f047b2a4",
+ "404.html": "c2d7211c6c4502a9d4d989599e5b5d7bff1450ea15c69bf3d9c9a7124b074681",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
@@ -41,23 +44,23 @@ FILES = {
  "assets/night-20261219.css": "4310c2ebe962071c997c49811a50ffad9d8cd77118e8ec48e95b496863d47500",
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
- "case-study.html": "ac181d795836c8cff98613b98e9b81419e792cd7b8ef940a2a29bfb87731edad",
- "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
+ "case-study.html": "ff9b2e041c8c3967a4e4e6875f9a02ce3160ae43b93f3ceee2e2d8af61fc29f3",
+ "compare.html": "32e632594d7369af4de513ac9aacbd063d80e33c9d8e1b35aa704e0492b07575",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "eed2aff8b33286da67d6b389f7a52c9428f8eb10e12cfd84e6f70740e6532b22",
+ "index.html": "fac6c7f8a31dad30aa2389797fbdc650319e37a4bb788ea3a55b5a00c3359c88",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "51aa803c7af132d0b85960bc36733bd72ee9da7ef6d59746617182747da61bc1",
- "privacy.html": "05d45b390e150015fb7ec5c05eefb45f940e8b260801e96eff1d94f261b57552",
+ "pricing.html": "9e17de003b5dfca042e7480052aeb06a7bdc677322ed7be7304ef22ea7890ff6",
+ "privacy.html": "cd22b73d139448aae99ef1d70327746d8c9495a65a02f18723d19bbe4dd9bd9a",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "1121cd0ae1ac18c2b8f36804bc3ff53574f20f407580120f520fae898408356a",
- "sitemap.xml": "12a7f0fd2b1fc178e68b95749b33fedc2c6ed734be405a1d925de52c2eb990a3",
- "terms.html": "9d8cac4d21a2c1eb9c5886b8065a0623579ed79173bb4526fe8b1e2cf176def6",
- "why-it-matters.html": "e79f1fc9fb9db232abf71b29132a84ec0095733a5290c9dfba135ef97857c1ab"
+ "security.html": "1fd78ab38e64ce87b50692cd620668ae12060618b4e19412e0ab5674d6d7a796",
+ "sitemap.xml": "5cdb9ab54bb1f9c126e10e5983b0606cea28294fd165a0d69312c8e2e7fd70dd",
+ "terms.html": "cb49e6d527c89715c254ed1659d0c931c598d79e6e87fbc78a8802ce730f38c3",
+ "why-it-matters.html": "4355d101b7f0a3d13b3c01034eaac5e17c810f2aca8675c9f4a47e7d665b6c44"
 }
 
 
