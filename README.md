@@ -184,7 +184,7 @@ Paul approved it, and it went live on December 21, 2026 (deployment dpl_C7JXpmPT
 
 ## Sixteenth publish, December 21, 2026: sales review (preview only, not live)
 
-Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The preview is built from the files in vercel-build, pinned to commit 1221efb. Production only after Paul approves.
+Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The preview is built from the files in vercel-build, pinned to commit 19f0857. Production only after Paul approves.
 
 * Price: the hero, the Pilot card, the Cost to start row and the pricing page show the all in cost to start, about $10,300: $6,500 to Washborne plus about $3,800 for the standard Mac Studio (M5 Max, 64GB, 1TB). That Mac was $3,799 at Abt, an Apple retailer, on December 21, 2026; Apple's own store page did not show prices when checked. With the M5 Ultra upgrade, from $5,499, the total is about $12,000. The structured data still lists only Washborne's own fees.
 * Case study: Neal H. Rosenberg's approved paragraph, word for word, on the homepage and /case-study. Four numbers: 36,000 communications, under 30 hours of Paul's time, 8 items flagged, 0 records sent to outside AI providers. A footnote explains the 150 hour estimate (40 to 60 emails an hour and 6 to 12 seconds per text, about 150 to 250 hours). The line saying the numbers do not measure hours saved is gone, and so is "Shared with the firm's permission." Tool names (LM Studio, Ollama, AnythingLLM) now appear only on /case-study, for IT teams.
@@ -203,3 +203,9 @@ Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The pr
   * The risk section is titled Why law firms want control over their AI and now sits after the case study. The three cases are unchanged.
   * New section after How it works: Keep the tools you trust. Add private AI. (Westlaw and Lexis, Word and Outlook, the firm's own computers, its document system.)
   * About adds the line Founder led. Personally installed. Professionally supported. The hero adds: so your lawyers spend less time searching through documents and more time practicing law.
+* Round three, after the reviewer agreed with Claude's critique:
+  * Wording: Demonstrated on a real legal project; 8 factual corrections and financial discrepancies flagged; Keep the legal research and office tools you already use; No privilege for a client's consumer AI chats (Heppner was one client's own consumer AI use).
+  * New section after the case study, When does private AI pay for itself?, with a break-even calculator (public/assets/breakeven-20261221.js): first year cost ($5,500 + about $3,800 Mac + $1,000 per month of support) divided by the visitor's hourly figure. Example: $200 an hour, 12 months, about $21,300 and 107 hours. No productivity figure is assumed, and nothing typed leaves the page.
+  * FAQ: nine questions on the homepage (the reviewer's eight plus Do our lawyers have to use a Mac?), headed Questions lawyers ask, with a link to the new /faq page (faq.html) holding all nineteen. Sitemap adds /faq.
+  * The homepage Cost to start a Pilot row is gone (it repeated the Pilot card). The hardware note under Packages says Mac prices are typical retail prices as of December 2026 and taxes are extra. /pricing keeps the full breakdown.
+  * Positioning is now frozen until Paul hears from practicing lawyers.
