@@ -1,12 +1,12 @@
 """Vercel build for washborne.com, December 21, 2026, nineteenth publish: navy, cream and gold. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 662ef37807700421741845cd2ee2a9969a0a9379
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 4e6bc99b868a6415fbbf3aee1d91d439f9816ac7
 (branch nineteenth-publish-navy-rebuild), checks each one against the tested copy, and writes them to dist/.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/662ef37807700421741845cd2ee2a9969a0a9379/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/4e6bc99b868a6415fbbf3aee1d91d439f9816ac7/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "4e82390e45e7abd93574b646f482895a46b6ce7893b93a2db5ebdc70de3fdd48",
@@ -51,14 +51,14 @@ FILES = {
  "favicon-navy.svg": "7127880d2152ba65287fdea57eac504c81f82d6b0f41e4d590a9596b0beb4ecc",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "db92f083ce78c06a7f85c74567ab35a074eb0af0fc5a6f39e5c2161826e76cb2",
+ "index.html": "b1c1c6fc747600491a05ebc003198a289c2826365af17b3707f08e44a4f9f8ae",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "og-washborne-private-ai-v5.png": "acaba618c3b66a8055ef9c933c5e77db50dd6e4323ad5cc5d52905ff9eba8063",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "a2db4b8a06813641d98f705c15c69897cc8c2409707f1f7dd7d96c2b36d12160",
+ "pricing.html": "9833891d2a4c544ef9b2b06648574c4e6c10d8ae3297716fd2adb71b3a8231c4",
  "privacy.html": "0423ed6e1a005efe6fbec199bc162f33491e50d6c544237e7fb5a719475426ba",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
  "security.html": "1235929937c1e8a256441f277f9a6ad303549954b80f30e73d4c5bef24c3b72c",
