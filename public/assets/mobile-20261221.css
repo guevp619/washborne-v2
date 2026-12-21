@@ -1,0 +1,169 @@
+/* Washborne on phones (December 21, 2026, seventeenth publish). Loads last, on every page.
+   Desktop (1024px and wider) is unchanged. No wording is removed: the same text, laid out for a phone. */
+
+/* The phone menu. The blurred header trapped the menu inside its own 64px once the page had scrolled,
+   so the menu opened with no height. A solid header lets it fill the screen from anywhere on the page. */
+@media (max-width:1023.98px){
+  .js .site-header.is-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--canvas)}
+  .drawer{overscroll-behavior:contain}
+  .drawer nav{padding-top:8px;padding-bottom:32px}
+  .drawer nav>ul{border-top-width:0}
+  .drawer li a{padding-top:12px;padding-bottom:12px;font-size:22px;line-height:28px}
+  .drawer .btn-primary.mt-8{margin-top:20px}
+  .drawer .mt-6{margin-top:12px}
+}
+
+/* Swipe hint and the diagram caption: hidden or worded by screen size. */
+.swipe-hint,.cap-tall{display:none}
+
+/* Phones and tablets */
+@media (max-width:1023.98px){
+  /* First screen: headline, intro, booking button. The details and the demo follow. */
+  .hero-text>.lede{order:3}
+  .hero-text>div{order:4}
+  .hero-text>.hero-sub{order:5;margin-top:28px}
+  .hero-text>.hero-proof{order:6}
+  .hero-text>div:last-child{order:7}
+  .hero-chat{order:8}
+
+  /* The office diagram: the upright version up to 1023px, because the wide one shrinks its labels too far. */
+  .diagram-wide{display:none}
+  .diagram-tall{display:block}
+  .cap-wide{display:none}
+  .cap-tall{display:inline}
+
+  /* About: the line under the photo starts on its own line instead of wrapping around the photo. */
+  #about p.font-serif{clear:both;padding-top:10px;margin-top:0;font-size:22px}
+  #about .lede.mt-6{margin-top:10px}
+
+  #results .mono-label{min-height:0;font-size:12px}
+  #results sup,article sup{font-size:12px}
+}
+
+/* Comfortable tap targets on touch screens. */
+@media (pointer:coarse){
+  .text-link{padding-block:13px;margin-block:-13px}
+  #architecture ul.mt-8{row-gap:22px}
+  .wbm-tabs button,.wbm-try button,.wbm-send,.wbm-ask{min-height:44px}
+  .wbm-try button{padding-inline:14px}
+  [data-chat-demo] .wbm-src .wbm-chip{min-height:40px;padding-inline:10px}
+  .wbm-pass-x{width:44px;height:44px}
+}
+
+/* Phones */
+@media (max-width:639.98px){
+  /* Hero */
+  main>section[aria-labelledby="hero-title"]{padding-top:24px;padding-bottom:40px}
+  .hero-text>.eyebrow{font-size:12px;letter-spacing:.12em}
+  .hero-h1{margin-top:14px;font-size:min(9.1vw,40px);line-height:1.08}
+  .hero-text>.lede{margin-top:16px;font-size:17px;line-height:1.55}
+  .hero-text>div.mt-10{margin-top:22px;gap:14px;align-items:stretch}
+  .hero-text>div.mt-10 .text-link{align-self:center}
+  .hero-text>.hero-sub{margin-top:28px;font-size:16px;line-height:1.6}
+  .hero-text>.hero-proof{margin-top:16px;font-size:16px;line-height:1.6}
+  .hero-proof .text-link{white-space:nowrap}
+  .hero-text>div.mt-12{margin-top:24px}
+  .hero-chat{margin-top:32px}
+  main .btn-primary{width:100%;min-height:52px}
+
+  /* Demo: more room for the answer. */
+  .wbm-body{padding:14px 14px 14px}
+  .wbm-dots{display:none}
+  .wbm-try{margin-left:-14px;margin-right:-14px;padding:0 14px 2px}
+  .wbm-list li{gap:8px}
+
+  /* Sections */
+  main>section.section-wb{padding-top:36px;padding-bottom:36px}
+  main>section.section-wb .mt-12,main>section.section-wb .mt-14{margin-top:22px}
+  main>section.section-wb .h2-wb{font-size:28px}
+  main>section.section-wb .h2-wb.mt-5{margin-top:10px}
+  main>section.section-wb .lede.mt-6{margin-top:12px}
+  main>section.section-wb p.mt-8{margin-top:20px}
+
+  /* Numbers: one line each, the figure on the left and what it means on the right. */
+  #results dl,.cs-stats{grid-template-columns:minmax(0,1fr);border-bottom-width:0}
+  #results dl>div,#results dl>div:nth-child(n),.cs-stats>div{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;align-content:start;
+    padding:14px 0;border-left-width:0;border-bottom:1px solid var(--line)}
+  #results dl>div>dt,.cs-stats>div>dt{grid-column:2;grid-row:1}
+  #results dl>div>dd.stat-num,.cs-stats>div>dd.stat-num{grid-column:1;grid-row:1/span 2;margin-top:0;font-size:25px;line-height:1.2;letter-spacing:-.01em}
+  #results dl>div>dd:not(.stat-num),.cs-stats>div>dd:not(.stat-num){grid-column:2;grid-row:2;margin-top:4px;font-size:14px;line-height:1.5}
+  #results dt.mono-label,.cs-stats dt.mono-label{min-height:0;letter-spacing:.03em;line-height:1.4}
+
+  /* Lists of points: full width rows with a line between them, instead of boxes inside the margins. */
+  #value ul.grid,#risks ul.grid,#fits ul.grid,#architecture ul.grid{grid-template-columns:minmax(0,1fr);border-left-width:0}
+  #value ul.grid>li,#risks ul.grid>li,#fits ul.grid>li,#architecture ul.grid>li{padding:14px 0;border-right-width:0}
+  #value ul.grid p.mt-3,#risks ul.grid p.mt-3,#fits ul.grid p.mt-3,#architecture ul.grid p{margin-top:5px;font-size:15px;line-height:1.55}
+  #architecture ul.grid h3{font-size:16px}
+  #fits ul.grid>li:last-child{padding-bottom:0;border-bottom-width:0}
+  #risks ul.grid h3{margin-top:5px;font-size:21px}
+  #risks h3.mt-12{margin-top:28px}
+  #risks ul.mt-6{margin-top:12px}
+  #risks p.border-t{border-top-width:0;padding-top:0}
+
+  /* About */
+  #about .mt-6.space-y-4{margin-top:14px;font-size:15.5px;line-height:1.6}
+  #about .space-y-4>:not([hidden])~:not([hidden]){margin-top:12px}
+
+  /* How it works: the diagram uses the full width, so its labels are easy to read. */
+  #architecture figure{padding:0;border-width:0}
+  #architecture figure figcaption{margin-top:14px;padding-top:0;border-top-width:0}
+
+  /* Packages: separate cards that run to the edge of the screen. */
+  .swipe-hint{display:block;margin-top:18px;font-size:14px;color:var(--muted)}
+  main>section#packages ul.grid{gap:12px;margin:10px -20px 0;padding:0 20px;scroll-padding-inline:20px;border-width:0;align-items:flex-start}
+  #packages ul.grid>li{flex:0 0 86%;padding:18px;border-width:1px;background:var(--surface)}
+  #packages ul.grid>li .space-y-2{line-height:1.5}
+  main>section#packages .mt-14.grid{margin-top:32px}
+  #packages dl dd.mt-3{font-size:15px;line-height:1.55}
+
+  /* Setup: one step per row. */
+  #deployment ol.grid{grid-template-columns:minmax(0,1fr)}
+  #deployment ol.grid>li,#deployment ol.grid>li:nth-child(even){padding:14px 0 14px 22px;border-left-width:0}
+  #deployment ol.grid>li>span[aria-hidden]{position:absolute;left:0;top:23px;margin:0}
+  #deployment ol.grid h3{font-size:20px}
+  #deployment ol.grid p{margin-top:3px;font-size:15px;line-height:1.55}
+
+  /* Questions */
+  details.acc>summary{padding-top:15px;padding-bottom:15px}
+  details.acc>summary h3{font-size:19px;line-height:1.35}
+  details.acc>p{padding-right:0;padding-bottom:20px;line-height:1.6}
+  #faq .container-wb{gap:22px}
+  #faq p.mt-6{margin-top:12px}
+
+  /* Contact */
+  #contact .container-wb{gap:28px}
+  #contact .mt-8{margin-top:22px}
+  #contact dl{padding-top:20px}
+  #contact dl.space-y-7>:not([hidden])~:not([hidden]){margin-top:16px}
+  #contact dl a.text-link,footer a.text-link{padding-block:14px;margin-block:-14px}
+  #contact .bg-surface{padding:18px}
+  #contact form .mb-6{margin-bottom:16px}
+  #contact form .btn-ghost{min-height:48px}
+
+  /* Inner pages */
+  main>article{padding-top:24px;padding-bottom:36px}
+  main>article h1.font-serif{margin-top:10px;font-size:34px;line-height:1.12}
+  main>article .lede{margin-top:14px;font-size:17px;line-height:1.55}
+  main>article .mt-12{margin-top:24px}
+  main>article dl:not(.cs-stats)>div{padding-top:16px;padding-bottom:16px}
+  main>article dl:not(.cs-stats) .stat-num{margin-top:6px;font-size:36px}
+  main>article dl:not(.cs-stats) dd:not(.stat-num){margin-top:6px;line-height:1.55}
+  main>article dl>div:last-child{border-bottom-width:0}
+  main>article .prose-wb.mt-10{margin-top:20px;padding-top:8px}
+  main>article dl+.prose-wb.mt-10{margin-top:0;padding-top:0}
+  #compliance article.py-10{padding-top:20px;padding-bottom:20px}
+  #compliance article .mt-5{margin-top:10px;line-height:1.6}
+  main>article .prose-wb>p:only-child a{display:inline-flex;align-items:center;min-height:44px}
+
+  /* Footer: links in two columns. */
+  footer .container-wb.py-14{gap:26px;padding-top:32px;padding-bottom:28px}
+  footer nav ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+  footer nav ul.space-y-2>li:not([hidden])~li:not([hidden]){margin-top:0}
+  footer nav li a{display:flex;align-items:center;min-height:44px;font-size:15px}
+  footer nav .mono-label.mb-3{margin-bottom:4px}
+}
+
+/* The smallest phones: the diagram runs a little past the margins, so its labels stay readable. */
+@media (max-width:359.98px){
+  #architecture figure .diagram-tall{width:calc(100% + 28px);max-width:none;margin-left:-14px;margin-right:-14px}
+}
