@@ -212,3 +212,10 @@ Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The pr
 * Round four, Paul's direction: Washborne means better decisions, and the site does not talk about billing or saving billable hours. The break-even section and calculator are gone (public/assets/breakeven-20261221.js removed). In their place, after the case study: Better decisions from your own files, with four points: find the holes in the other side's case once the discovery is loaded, catch mistakes before you file (the case study's 8 flags), walk in prepared with a timeline, and take on more matters before the next hire. Washborne does not come with a law database, so the section stays with the firm's own files; legal research stays in Westlaw and Lexis.
 
 Paul approved the round four preview, and the sixteenth publish was sent to production on December 21, 2026 (deployment dpl_CUyUWNuZZqA8CXag9QeLrnbqqnBf). The fifteenth publish, dpl_C7JXpmPThtQhoAuXcr8qT7pPxeju, stays in Vercel for rollback. Start the next publish from this branch, sixteenth-publish-sales-review.
+
+## Phone menu fix, December 21, 2026 (live)
+
+Built on the sixteenth publish, on branch sixteenth-publish-menu-fix, pinned to commit 011824a. Paul asked for the menu fix on the live site. It went live on December 21, 2026 (deployment dpl_BC3TrNFxR9LfnAP2svA91rWEGGTK). The sixteenth publish, dpl_CUyUWNuZZqA8CXag9QeLrnbqqnBf, stays in Vercel for rollback.
+
+* Once the page had scrolled, the phone menu opened with no height, because the blurred header trapped it. The new public/assets/menu-20261221.css, linked last on every page, makes the header solid below 1024px. Nothing else changed.
+* The rest of the phone work is on branch seventeenth-publish-mobile, in preview. It already contains this same fix inside mobile-20261221.css, so it replaces this version without losing the menu fix.
