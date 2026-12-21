@@ -228,3 +228,14 @@ Built on the sixteenth publish, on branch seventeenth-publish-mobile. The previe
 * At 390px wide the homepage went from about 19,200px to 16,500px tall. No page scrolls sideways from 320px up.
 
 Paul approved the preview, and the seventeenth publish went live on December 21, 2026 (deployment dpl_7JkYV8TvraCpTWMHG3wV8V6nBbY6, a production redeploy of the preview dpl_HLYgZ7phhh9YhnUWfoTweMPLqsBD). Just before it, the menu fix alone was live for a few minutes (branch sixteenth-publish-menu-fix, deployment dpl_BC3TrNFxR9LfnAP2svA91rWEGGTK), which stays in Vercel for rollback. This version includes that fix. Start the next publish from this branch, seventeenth-publish-mobile.
+
+## Eighteenth publish, December 21, 2026: dark first page on phones (preview only, not live)
+
+Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. The preview is built from the files in vercel-build, pinned to commit 2d96516. Production only after Paul approves.
+
+* Paul picked a mix of two designs: swipe cards on the first page (A) with the dark background and large questions of the one question at a time design (D).
+* Phones and tablets only, below 1024px. Desktop is unchanged.
+* The homepage first screen is dark: headline, intro, a gold Book a private demo button and the line Free. 30 minutes. No client files needed. Then Six answers in one minute, six cards to swipe or step through with buttons: what it is, whether files leave the office, does it work, what if Paul is unavailable, what it costs, what happens next. Every answer comes from wording already on the site or the FAQ page.
+* On phones the longer intro, the proof line, the packages link and the line beside the small photo are hidden from the first screen, because the cards cover them. Desktop still shows them.
+* The header and menu are dark on every page below 1024px. The rest of each page stays light.
+* New files: public/assets/dark-20261221.css (loaded last on every page) and public/assets/cards-20261221.js (homepage). Swiping works without the script.
