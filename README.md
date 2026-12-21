@@ -240,3 +240,16 @@ Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. 
 * The header and menu are dark on every page below 1024px. The rest of each page stays light.
 * New files: public/assets/dark-20261221.css (loaded last on every page) and public/assets/cards-20261221.js (homepage). Swiping works without the script.
 * Color, from Paul's question about the old logo: the original Washborne navy, #1A253D, with the logo's cream, #F2EEE3, replaces black and gold on phones and tablets. Navy could not simply replace the gold on black (contrast 1.3 to 1), so navy became the background. White on navy is 14.2 to 1, cream on navy 13.2 to 1. On the light part of each page, buttons, small labels and prices are navy too. Desktop still uses black and brass.
+
+## Nineteenth publish, December 21, 2026: navy, cream and gold (preview only, not live)
+
+Built on the eighteenth publish, which stayed a preview, on branch nineteenth-publish-navy-rebuild. The preview is built from the files in vercel-build, pinned to commit 662ef37. Production only after Paul approves.
+
+* Paul picked option G for the whole site, phones and desktop: navy #1A253D and cream from the original Washborne logo, with gold #E2C48E.
+* One new stylesheet, public/assets/brand-20261221.css, loaded last on every page, sets all the colors. It replaces dark-20261221.css from the eighteenth publish, which never went live.
+* Navy: the header, menu, homepage first screen, the title band on every inner page, the closing booking section and the footer. Cream: page backgrounds and the six answer cards. Long text is dark navy on cream or white.
+* Gold: every booking button on navy, including Book a demo in the header, which Paul asked to have highlighted. Booking buttons on cream are navy, because gold on cream is hard to see.
+* The six answers show as a grid of cards on desktop, and one at a time to swipe on phones and tablets.
+* New icon (favicon-navy, apple-touch-icon-navy) and share picture (og-washborne-private-ai-v5.png) in the same colors.
+* Wording: nothing removed. Added since the seventeenth publish: the six cards and the line Free. 30 minutes. No client files needed.
+* Checked on all ten pages at 320, 393, 820, 1024 and 1440px: no sideways scrolling, and all text meets 4.5 to 1 contrast (3 to 1 for large text).
