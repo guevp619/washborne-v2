@@ -104,7 +104,16 @@ main>section.section-wb:has(>.page-top){padding-top:0!important;border-top-width
   .qa-rail{margin-left:-20px;margin-right:-20px;scroll-padding-inline:20px}
   .qa-track{padding:0 20px}
   .hero-text>.hero-free{text-align:center}
+  /* A little smaller, so the first line of the headline always fits on one line in Safari too. */
+  .hero-h1{font-size:min(8.7vw,40px)}
   .page-top h1.font-serif,main>section.section-wb .page-top h1.h2-wb{font-size:34px}
 }
 @media (max-width:374.98px){.qa-card{width:calc(100vw - 72px)}.qa-card h3{font-size:26px}.qa-card p.qa-a{font-size:16.5px}}
 @media (prefers-reduced-motion:reduce){.qa-track.is-nudge{animation:none}}
+/* Smallest phones: keep the gold Book a demo button in the header by tightening the logo and the gaps. */
+@media (max-width:359.98px){
+  .site-header .hdr-cta-sm{display:inline-flex;padding-left:9px;padding-right:9px;font-size:13px;white-space:nowrap}
+  .site-header .container-wb{gap:8px}
+  .site-header .container-wb>div{gap:8px}
+  .site-header .container-wb>a{font-size:13.5px;letter-spacing:.17em}
+}

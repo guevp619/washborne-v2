@@ -33,7 +33,12 @@
 
   next.addEventListener('click', forward);
   swipe.addEventListener('click', forward);
-  back.addEventListener('click', function () { go(Math.max(0, at - 1)); });
+  back.addEventListener('click', function () {
+    /* Tablets show two or three cards at once, so the last positions share the same end point: step back past it. */
+    var end = rail.scrollWidth - rail.clientWidth, n = at - 1;
+    while (n > 0 && n * step() >= end - 4) n--;
+    go(Math.max(0, n));
+  });
   rail.addEventListener('scroll', function () { if (rail.scrollLeft > 6) moved = true; read(); }, { passive: true });
   window.addEventListener('resize', read);
   read();
