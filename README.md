@@ -182,7 +182,7 @@ Built on the fourteenth publish, same branch. Paul found the Pilot card confusin
 
 Paul approved it, and it went live on December 21, 2026 (deployment dpl_C7JXpmPThtQhoAuXcr8qT7pPxeju). The fourteenth publish, dpl_6nmdK4HJSib1Z4CW2Vwx4gMfXeSh, stays in Vercel for rollback. Start the next publish from this branch, fourteenth-publish-price-and-risks, so these changes are not overwritten.
 
-## Sixteenth publish, December 21, 2026: sales review (preview only, not live)
+## Sixteenth publish, December 21, 2026: sales review (live)
 
 Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The preview is built from the files in vercel-build, pinned to commit 0336515. Production only after Paul approves.
 
@@ -210,3 +210,5 @@ Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The pr
   * The homepage Cost to start a Pilot row is gone (it repeated the Pilot card). The hardware note under Packages says Mac prices are typical retail prices as of December 2026 and taxes are extra. /pricing keeps the full breakdown.
   * Positioning is now frozen until Paul hears from practicing lawyers.
 * Round four, Paul's direction: Washborne means better decisions, and the site does not talk about billing or saving billable hours. The break-even section and calculator are gone (public/assets/breakeven-20261221.js removed). In their place, after the case study: Better decisions from your own files, with four points: find the holes in the other side's case once the discovery is loaded, catch mistakes before you file (the case study's 8 flags), walk in prepared with a timeline, and take on more matters before the next hire. Washborne does not come with a law database, so the section stays with the firm's own files; legal research stays in Westlaw and Lexis.
+
+Paul approved the round four preview, and the sixteenth publish was sent to production on December 21, 2026 (deployment dpl_CUyUWNuZZqA8CXag9QeLrnbqqnBf). The fifteenth publish, dpl_C7JXpmPThtQhoAuXcr8qT7pPxeju, stays in Vercel for rollback. Start the next publish from this branch, sixteenth-publish-sales-review.
