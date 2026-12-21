@@ -231,7 +231,7 @@ Paul approved the preview, and the seventeenth publish went live on December 21,
 
 ## Eighteenth publish, December 21, 2026: dark first page on phones (preview only, not live)
 
-Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. The preview is built from the files in vercel-build, pinned to commit 2d96516. Production only after Paul approves.
+Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. The preview is built from the files in vercel-build, pinned to commit 6211138. Production only after Paul approves.
 
 * Paul picked a mix of two designs: swipe cards on the first page (A) with the dark background and large questions of the one question at a time design (D).
 * Phones and tablets only, below 1024px. Desktop is unchanged.
@@ -239,3 +239,4 @@ Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. 
 * On phones the longer intro, the proof line, the packages link and the line beside the small photo are hidden from the first screen, because the cards cover them. Desktop still shows them.
 * The header and menu are dark on every page below 1024px. The rest of each page stays light.
 * New files: public/assets/dark-20261221.css (loaded last on every page) and public/assets/cards-20261221.js (homepage). Swiping works without the script.
+* Color, from Paul's question about the old logo: the original Washborne navy, #1A253D, with the logo's cream, #F2EEE3, replaces black and gold on phones and tablets. Navy could not simply replace the gold on black (contrast 1.3 to 1), so navy became the background. White on navy is 14.2 to 1, cream on navy 13.2 to 1. On the light part of each page, buttons, small labels and prices are navy too. Desktop still uses black and brass.
