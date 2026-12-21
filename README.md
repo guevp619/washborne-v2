@@ -213,7 +213,7 @@ Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The pr
 
 Paul approved the round four preview, and the sixteenth publish was sent to production on December 21, 2026 (deployment dpl_CUyUWNuZZqA8CXag9QeLrnbqqnBf). The fifteenth publish, dpl_C7JXpmPThtQhoAuXcr8qT7pPxeju, stays in Vercel for rollback. Start the next publish from this branch, sixteenth-publish-sales-review.
 
-## Seventeenth publish, December 21, 2026: phones (preview only, not live)
+## Seventeenth publish, December 21, 2026: phones (live)
 
 Built on the sixteenth publish, on branch seventeenth-publish-mobile. The preview is built from the files in vercel-build, pinned to commit f0df401. Production only after Paul approves.
 
@@ -226,3 +226,5 @@ Built on the sixteenth publish, on branch seventeenth-publish-mobile. The previe
 * About: Founder led. Personally installed. Professionally supported. is now three short lines beside a slightly larger photo on phones. Paul picked this from four options.
 * Demo (public/assets/chat-demo-20261221.js): a new answer keeps the question in view on phones, and the keyboard closes after Ask.
 * At 390px wide the homepage went from about 19,200px to 16,500px tall. No page scrolls sideways from 320px up.
+
+Paul approved the preview, and the seventeenth publish went live on December 21, 2026 (deployment dpl_7JkYV8TvraCpTWMHG3wV8V6nBbY6, a production redeploy of the preview dpl_HLYgZ7phhh9YhnUWfoTweMPLqsBD). Just before it, the menu fix alone was live for a few minutes (branch sixteenth-publish-menu-fix, deployment dpl_BC3TrNFxR9LfnAP2svA91rWEGGTK), which stays in Vercel for rollback. This version includes that fix. Start the next publish from this branch, seventeenth-publish-mobile.
