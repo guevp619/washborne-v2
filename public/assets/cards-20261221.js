@@ -20,6 +20,8 @@
     swipeLabel.textContent = n === last ? 'Start again' : 'Swipe';
   }
   function read() {
+    /* On desktop all six cards show at once, so the row is not a stop for the Tab key. */
+    rail.tabIndex = rail.scrollWidth > rail.clientWidth + 2 ? 0 : -1;
     var end = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
     show(end && rail.scrollLeft > 0 ? last : Math.max(0, Math.min(last, Math.round(rail.scrollLeft / step()))));
   }
