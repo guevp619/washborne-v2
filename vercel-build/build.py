@@ -1,6 +1,6 @@
 """Vercel build for washborne.com, December 21, 2026, seventeenth publish: phones. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 531b929f9dc74792878d954a74a1c45e358b59b0
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit f0df40163edaa44229bc60c2c384e19d4e31b4c3
 (branch seventeenth-publish-mobile), checks each one against the tested copy, and writes them to dist/. Built on the sixteenth
 publish (sales review). Changes: new assets/mobile-20261221.css on every page, the upright diagram and swipe hint in index.html,
 and assets/chat-demo-20261221.js. No existing wording is removed.
@@ -8,7 +8,7 @@ Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/531b929f9dc74792878d954a74a1c45e358b59b0/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/f0df40163edaa44229bc60c2c384e19d4e31b4c3/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "8b6df1f0cc6f3ea6aae4e9d86da4a99482ae5b9f3c35a8bdf4a8698e472ee97f",
@@ -38,7 +38,7 @@ FILES = {
  "assets/fonts/newsreader-vietnamese-wght-normal.woff2": "f0dcc9795666850cc4cd8d50d55c44d48d9103cc86f552b4a12f0793eb915840",
  "assets/hero-20261218.css": "4c020a38d8b7c40f5b4d988026c17d95af00ee6e7d2a81c45a63415cc3eb8895",
  "assets/light-20261217d.css": "41574da43d6d8711104b525e3c7bb988e803af2014dec6a419bd742edfc58bdc",
- "assets/mobile-20261221.css": "7242c0f2e7dc80946db39805faff18d703592c64b803433f899506299d7da1a4",
+ "assets/mobile-20261221.css": "63246b35d7d37961ee7178bbdc1ef416a691c388c7d81512cafd69997afd257b",
  "assets/night-20261219.css": "4310c2ebe962071c997c49811a50ffad9d8cd77118e8ec48e95b496863d47500",
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
@@ -48,7 +48,7 @@ FILES = {
  "faq.html": "3f169487d9650ff17117891229e7a92256050696ba536b00b347c7766de879c3",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "9abdf81685addf984be0ef7e2885859fc6175abdff8f134df4616144c63d7ab2",
+ "index.html": "e2f545b4c099912aac3e5482c6a63ba7990a7297b5d3a131d3d30b7d3132eee1",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",

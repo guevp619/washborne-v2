@@ -215,7 +215,7 @@ Paul approved the round four preview, and the sixteenth publish was sent to prod
 
 ## Seventeenth publish, December 21, 2026: phones (preview only, not live)
 
-Built on the sixteenth publish, on branch seventeenth-publish-mobile. The preview is built from the files in vercel-build, pinned to commit 531b929. Production only after Paul approves.
+Built on the sixteenth publish, on branch seventeenth-publish-mobile. The preview is built from the files in vercel-build, pinned to commit f0df401. Production only after Paul approves.
 
 * Menu fix: once the page had scrolled, the phone menu opened with no height, because the blurred header trapped it. The header is now solid below 1024px and the menu fills the screen from anywhere on the page. This bug was live on every page.
 * New stylesheet public/assets/mobile-20261221.css, loaded last on every page. All of its layout rules sit below 1024px. Desktop is unchanged, checked pixel by pixel on all ten pages.
@@ -223,6 +223,6 @@ Built on the sixteenth publish, on branch seventeenth-publish-mobile. The previe
 * Case study numbers are rows with the figure on the left. Lists of points are full width rows instead of boxes. The four setup steps are one per row. FAQ rows are tighter. Footer links are in two columns.
 * Packages: separate cards that swipe to the edge of the screen, with the line Swipe to see all three packages.
 * Diagram: the upright version is shorter with larger labels, is used up to 1023px, and its caption says top to bottom. Desktop still says left to right.
-* About: the line Founder led. Personally installed. Professionally supported. no longer wraps around the photo.
+* About: Founder led. Personally installed. Professionally supported. is now three short lines beside a slightly larger photo on phones. Paul picked this from four options.
 * Demo (public/assets/chat-demo-20261221.js): a new answer keeps the question in view on phones, and the keyboard closes after Ask.
 * At 390px wide the homepage went from about 19,200px to 16,500px tall. No page scrolls sideways from 320px up.
