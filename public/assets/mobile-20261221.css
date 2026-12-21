@@ -100,7 +100,12 @@
   #risks ul.mt-6{margin-top:12px}
   #risks p.border-t{border-top-width:0;padding-top:0}
 
-  /* About */
+  /* About: the three short lines sit beside the photo, under the name, and end level with it. */
+  #about .container-wb>img{width:128px;max-width:128px}
+  #about .mono-label.mt-3{margin-top:4px}
+  #about p.font-serif{clear:none;margin-top:10px;padding-top:0;font-family:Inter Variable,Inter,system-ui,sans-serif;font-size:15px;line-height:1.5;white-space:nowrap}
+  #about p.font-serif span{display:block}
+  #about .lede.mt-6{clear:both;margin-top:0;padding-top:10px}
   #about .mt-6.space-y-4{margin-top:14px;font-size:15.5px;line-height:1.6}
   #about .space-y-4>:not([hidden])~:not([hidden]){margin-top:12px}
 
@@ -161,6 +166,13 @@
   footer nav ul.space-y-2>li:not([hidden])~li:not([hidden]){margin-top:0}
   footer nav li a{display:flex;align-items:center;min-height:44px;font-size:15px}
   footer nav .mono-label.mb-3{margin-bottom:4px}
+}
+
+/* Narrower phones: a slightly smaller photo, so the lines beside it never wrap. */
+@media (max-width:374.98px){#about .container-wb>img{width:112px;max-width:112px;margin-bottom:28px}}
+@media (max-width:359.98px){
+  #about .container-wb>img{width:96px;max-width:96px;margin-right:14px;margin-bottom:42px}
+  #about p.font-serif{font-size:13.5px}
 }
 
 /* The smallest phones: the diagram runs a little past the margins, so its labels stay readable. */
