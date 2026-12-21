@@ -130,3 +130,25 @@ Built on the ninth publish, on branch tenth-publish-update-wording, and merged i
 
 * The site no longer says the computer can be fully offline or never connects out. Apple's macOS security updates need a short connection to Apple's servers, which the firm opens and closes. AI software and models still update on verified media or through short update windows to approved sources.
 * Changed: the Updates row in Technical details for IT teams, the FAQ answer to Does it have to stay offline?, and the Updates section of the security overview. The Washborne support agreement drafted the same day uses the same wording.
+
+## Eleventh publish, December 20, 2026: Calendly booking link (preview only, not live)
+
+Built on the tenth publish, on branch eleventh-publish-calendly. A preview was built from the files in vercel-build, pinned to commit b3f36dc, and checked in a browser at desktop and phone sizes. It is not on washborne.com. It waits for two things: Paul's approval, and his Calendly page working. On December 20, 2026 at about 6:30 PM Eastern, calendly.com/paulguevara/30min showed "This calendar is currently unavailable." Calendly's help center says that means Calendly lost access to the connected calendar, and the fix is to reconnect it in Calendly's calendar settings.
+
+* Every Request a call button says Book a call and opens calendly.com/paulguevara/30min in a new tab. Screen readers also hear "opens Calendly in a new tab." This covers the header, the phone menu, the homepage hero (Book a 30-minute call) and the closing button on why-it-matters, on the homepage, why-it-matters, security, privacy, terms and the 404 page.
+* Compare is unchanged, at Paul's earlier request. Its buttons still go to the contact section.
+* Contact section: the heading is Book a 30-minute call. A Choose a time button opens Calendly, and the note under it says the form still drafts an email for anyone who prefers that. The form itself is unchanged.
+* Privacy (effective December 20, 2026): a new Calls you book item names Calendly and links to its privacy notice. Calendly is listed as the scheduling provider, and the request to leave out confidential details now covers call bookings. Sitemap date for privacy is December 20, 2026.
+* The site still loads no outside scripts. Calendly is a plain link, not an embed, so the privacy line about tracking scripts stays true.
+
+The eleventh publish went live on December 20, 2026 at about 6:51 PM Eastern (Vercel production deploy dpl_FFiVUQnc2sYDWemR6xMPvv2YjS2J), with the booking link calendly.com/office-washborne/30min from commit 8d78d8e.
+
+## Twelfth publish, December 21, 2026: website review quick fixes (preview only, not live)
+
+Built on the eleventh publish, on branch review-quick-fixes. The preview is built from the files in vercel-build, pinned to commit f2728c3. Production only after Paul approves.
+
+* Demo: a line above the practice tabs says Interactive example · Fictional files · Prewritten answers, so it is visible before anyone types. The badge in the demo window says Sample workflow instead of Running offline. Source buttons are unchanged.
+* FAQ What happens if the computer fails?: no longer promises that documents are not lost. It says the firm keeps its original files, recovery depends on the backups available and when they were last tested, and at setup Washborne and the firm's IT team agree on what is covered and who handles a restore. Confirm this matches the support agreement.
+* New page /case-study (case-study.html): How a Manhattan law firm reviewed about 36,000 messages with local AI. Same figures and attribution as the homepage (about 30,000 texts and 6,000 emails; 5 factual corrections and 3 financial discrepancies flagged; work done by Paul Guevara at the Law Offices of Neal H. Rosenberg, shared with the firm's permission), plus a note that the counts describe this engagement only. Linked from the homepage case study (Read the full case study) and from the footer on every page except Compare, which is unchanged at Paul's earlier request.
+* Sitemap adds /case-study. Homepage date December 21, 2026.
+* Not changed: pricing and support terms, the headline, the booking path.
