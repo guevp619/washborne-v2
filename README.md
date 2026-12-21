@@ -153,7 +153,7 @@ Built on the eleventh publish, on branch review-quick-fixes. The preview is buil
 * Sitemap adds /case-study. Homepage date December 21, 2026.
 * Not changed: pricing and support terms, the headline, the booking path.
 
-The twelfth publish went live on December 21, 2026 at about 9:41 PM Eastern on December 20 (Vercel production deploy dpl_2rc6CyhBw8KYZfoaoizQmQdezUNF), after Paul approved the preview.
+The twelfth publish went live on December 20, 2026 at about 9:41 PM Eastern (Vercel production deploy dpl_2rc6CyhBw8KYZfoaoizQmQdezUNF), after Paul approved the preview.
 
 ## Thirteenth publish, December 21, 2026: pricing page (preview only, not live)
 
