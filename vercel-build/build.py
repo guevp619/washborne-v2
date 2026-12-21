@@ -1,19 +1,19 @@
 """Vercel build for washborne.com, December 21, 2026, nineteenth publish: navy, cream and gold. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 4e6bc99b868a6415fbbf3aee1d91d439f9816ac7
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 5f0adb3ac164e44c49f71d2741e399037dd6e771
 (branch nineteenth-publish-navy-rebuild), checks each one against the tested copy, and writes them to dist/.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/4e6bc99b868a6415fbbf3aee1d91d439f9816ac7/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/5f0adb3ac164e44c49f71d2741e399037dd6e771/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "4e82390e45e7abd93574b646f482895a46b6ce7893b93a2db5ebdc70de3fdd48",
  "apple-touch-icon-navy.png": "d817fce511093fdfdd5d3b54f982eba3bf162b7e613279e89de508f114c80735",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
- "assets/brand-20261221.css": "dadc7c8ddf8f283c8ce3b2868818d2617d441eb66410925bc35eb28e3f118f7a",
- "assets/cards-20261221.js": "12f4d006ab2697e33ba1134b5fbb2dc515df1005a4e478d3068bc5d66e6d4d61",
+ "assets/brand-20261221.css": "fd06d7b6beb35a634e934ac284fcd6343a281ea2fea8db54df8cfeae6bcb2af1",
+ "assets/cards-20261221.js": "b9a4f0478c1fdaf03206a4713869420550633ca6387712dae4b20546eae700fa",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
  "assets/chat-demo-20261219.js": "7d063c068c1b0613d606096087e9d55e8158b1f1374821c25a49a5661f5ae2be",

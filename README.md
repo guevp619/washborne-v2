@@ -243,7 +243,7 @@ Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. 
 
 ## Nineteenth publish, December 21, 2026: navy, cream and gold (preview only, not live)
 
-Built on the eighteenth publish, which stayed a preview, on branch nineteenth-publish-navy-rebuild. The preview is built from the files in vercel-build, pinned to commit 4e6bc99. Production only after Paul approves.
+Built on the eighteenth publish, which stayed a preview, on branch nineteenth-publish-navy-rebuild. The preview is built from the files in vercel-build, pinned to commit 5f0adb3. Production only after Paul approves.
 
 * Paul picked option G for the whole site, phones and desktop: navy #1A253D and cream from the original Washborne logo, with gold #E2C48E.
 * One new stylesheet, public/assets/brand-20261221.css, loaded last on every page, sets all the colors. It replaces dark-20261221.css from the eighteenth publish, which never went live.
@@ -254,3 +254,5 @@ Built on the eighteenth publish, which stayed a preview, on branch nineteenth-pu
 * Wording: nothing removed. Added since the seventeenth publish: the six cards and the line Free. 30 minutes. No client files needed.
 * Checked on all ten pages at 320, 393, 820, 1024 and 1440px: no sideways scrolling, and all text meets 4.5 to 1 contrast (3 to 1 for large text).
 * Price: Paul asked for $10,000 to start in place of $10,300. The installation fee is now $5,200 (was $5,500) so the parts add up: $5,200 + $1,000 first month + about $3,800 for the Mac. Totals paid to Washborne are now $6,200, $8,200 for three months and $17,200 for a year; about $11,700 to start with the M5 Ultra. The pricing page now opens with the all in cost.
+* Fixed before going live: the gold Book a demo button now stays in the header on phones narrower than 360px; Back now works from the last card on tablets and phones held sideways; the headline has room to fit on its line in Safari.
+* Tested before going live: ten pages at twelve sizes from 320 to 2560px in Chrome; menu, every menu link, six cards, every demo question, sources and booking buttons clicked in Chrome and in WebKit, the engine Safari uses. No failures left.
