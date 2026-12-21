@@ -1,16 +1,16 @@
-"""Vercel build for washborne.com, December 21, 2026, sixteenth publish: sales review. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 21, 2026: the sixteenth publish plus the phone menu fix.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 03365157674958df8af9d02c2804abe34d853940
-(branch sixteenth-publish-sales-review), checks each one against the tested copy, and writes them to dist/. Built on the fifteenth
-publish (installation fee wording). Changes: index.html, case-study.html, pricing.html, compare.html and the new assets/sales-20261221.css, plus the Mac FAQ, Windows option and the round two sales edits; booking labels on every page; round three adds /faq; round four adds Better decisions from your own files.
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 011824a12935bd60d46e7ee2f8a38ae4139954f8
+(branch sixteenth-publish-menu-fix), checks each one against the tested copy, and writes them to dist/.
+The only change from the sixteenth publish is assets/menu-20261221.css, linked on every page.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/03365157674958df8af9d02c2804abe34d853940/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/011824a12935bd60d46e7ee2f8a38ae4139954f8/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
- "404.html": "0e53131c5eb2fa49514d690d4d1e87badda97258c9075b546bf235c3067e583b",
+ "404.html": "a7e7127b43423247617ca9ed2718b05e660e8df9d364a026ee6fac0bb2b69687",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
@@ -36,28 +36,29 @@ FILES = {
  "assets/fonts/newsreader-vietnamese-wght-normal.woff2": "f0dcc9795666850cc4cd8d50d55c44d48d9103cc86f552b4a12f0793eb915840",
  "assets/hero-20261218.css": "4c020a38d8b7c40f5b4d988026c17d95af00ee6e7d2a81c45a63415cc3eb8895",
  "assets/light-20261217d.css": "41574da43d6d8711104b525e3c7bb988e803af2014dec6a419bd742edfc58bdc",
+ "assets/menu-20261221.css": "6e7dc6fbc3d1ce3d67b395645ddf70aa9cc8a3b6c250a0861ffb9d1084ee7117",
  "assets/night-20261219.css": "4310c2ebe962071c997c49811a50ffad9d8cd77118e8ec48e95b496863d47500",
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
  "assets/sales-20261221.css": "04a82c41fe8fd1ebc19355efd517a406fee60bcd3cf655ac7ed138dd68154d4e",
- "case-study.html": "68ed154a7f86db5d6415bd87a639018b020c5a6d38dd4f3b780f836cd990d2c8",
- "compare.html": "07be5d5f9326e3150baa5b8020dff950e97135d3b2e0292a797efaabb5586bea",
- "faq.html": "5d7610ba55bad478a483498b20e64877acdf51e99d9eb0205ce062008e990032",
+ "case-study.html": "6c3402526115b7e58191f60a7c5b4e32d012742829a4890b76195c0e23723884",
+ "compare.html": "7d97a7ca40755616040d3a49c4636eaa7f2e6b5dc8ae06d5069293457c4e24e9",
+ "faq.html": "9e739186a145c078eea6866924cc597c228940f4dce6642d163552d22103987b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "9008e8dcaf002ed16532ffa50ab9f1cd37cd59439d7309e8a3f47282fd63ad3e",
+ "index.html": "cfc4258a3736d2f071009a583e9bd924f2d110e81c7ae19d7d9497af80b3d22c",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "d675b283b2bdf39fb2483d017d26c2e60a8306f22aa4c5867a68ae513ec5a8ef",
- "privacy.html": "2ed384d03e83c6e61d06a45e63926b1a653044366749e3ace01a80a2eeeb835b",
+ "pricing.html": "60e8df0329d95d124221c5bdf0402235a7537f96635dbbcf9f133af014489902",
+ "privacy.html": "3115a107df9c2edd59cf6d5a4460df82db96fa28eae360863eefb10c03752519",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "4cf97b0f2e3c39bdb1ee3cc1be1485414165efbc6740e679f609b98cbde0eaf0",
+ "security.html": "abe5b21fdc0e5fa216b2de5e29e219f0e02ef9f393eca2b8ce73977cfe08d40a",
  "sitemap.xml": "0d0526d3c86e62795a3cc727fa928590a73d34fb77b590133b588d5a9538ffb9",
- "terms.html": "cde288e912d858281b042983d9bc341afd9a54f31fbcdda1b35bbb91c02d9b19",
- "why-it-matters.html": "a0c8d800df839dc156b9a3ad57bc80e137f7bca997b2c032a1070b51558cd9c5"
+ "terms.html": "022dca32f26a75c4b306ae20e6da850fc39c24e9670e134a808b73682207effc",
+ "why-it-matters.html": "3313759c6fdc12eb240679ca6eef3324349abcf3366c7bed0280825ca58450e3"
 }
 
 
