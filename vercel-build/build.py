@@ -1,11 +1,11 @@
-"""Vercel build for washborne.com, December 21, 2026, thirteenth publish: the firm buys its hardware directly. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 21, 2026, thirteenth publish: the firm buys its hardware directly. Paul asked for it to go live on December 21, 2026.
 
 Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 8193421e5bab62b88988bf5e65a50134512e665a
 (branch thirteenth-publish-firm-buys-hardware), checks each one against the tested copy, and writes them to dist/. Built on
 the twelfth publish (website review quick fixes). Changes from it: Pilot installation $5,500, $6,500 to start with the
 first month of support; the firm buys the Mac directly from Apple; Pilot spec M5 Max, 64GB memory, 1TB storage, with an
 M5 Ultra 96GB upgrade; Firmwide and High-Volume Review hardware bought by the firm; footer, terms, privacy and security
-wording to match (Compare unchanged); sitemap dates.
+wording to match, and the footer on Compare; sitemap dates.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
