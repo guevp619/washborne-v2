@@ -1,16 +1,16 @@
 """Vercel build for washborne.com, December 21, 2026, sixteenth publish: sales review. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit f30ff9e7679b597c8ac1a15afae32b50d4eb3d06
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 1221efbe11300f00d35b4dcf010eb88cebe5eeb3
 (branch sixteenth-publish-sales-review), checks each one against the tested copy, and writes them to dist/. Built on the fifteenth
-publish (installation fee wording). Changes: index.html, case-study.html, pricing.html, compare.html and the new assets/sales-20261221.css, plus the Mac FAQ and Windows option.
+publish (installation fee wording). Changes: index.html, case-study.html, pricing.html, compare.html and the new assets/sales-20261221.css, plus the Mac FAQ, Windows option and the round two sales edits; booking labels on every page.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/f30ff9e7679b597c8ac1a15afae32b50d4eb3d06/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/1221efbe11300f00d35b4dcf010eb88cebe5eeb3/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
- "404.html": "c2d7211c6c4502a9d4d989599e5b5d7bff1450ea15c69bf3d9c9a7124b074681",
+ "404.html": "0e53131c5eb2fa49514d690d4d1e87badda97258c9075b546bf235c3067e583b",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
@@ -40,23 +40,23 @@ FILES = {
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
  "assets/sales-20261221.css": "04a82c41fe8fd1ebc19355efd517a406fee60bcd3cf655ac7ed138dd68154d4e",
- "case-study.html": "8c7d15b6f81b6d496167dde0fe19dabd7aaa04939bd871f96566e29a09da3313",
- "compare.html": "8acdec2979924b1f023b2010a8c1f1290243193607bd93060bb7e0f8d3933c4a",
+ "case-study.html": "68ed154a7f86db5d6415bd87a639018b020c5a6d38dd4f3b780f836cd990d2c8",
+ "compare.html": "07be5d5f9326e3150baa5b8020dff950e97135d3b2e0292a797efaabb5586bea",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "b0903c72962e3dd621d11b17f47e2507c63b570f3865bb5a8f62e6bc5b5be173",
+ "index.html": "131d15e989d3f8eb94345ae055e7a6694e7b0680b5c46984ad0ccb03187657bb",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "238200901dc747826e1c758061c0aa844866292db5ec2d572ff862305659e05a",
- "privacy.html": "cd22b73d139448aae99ef1d70327746d8c9495a65a02f18723d19bbe4dd9bd9a",
+ "pricing.html": "d675b283b2bdf39fb2483d017d26c2e60a8306f22aa4c5867a68ae513ec5a8ef",
+ "privacy.html": "2ed384d03e83c6e61d06a45e63926b1a653044366749e3ace01a80a2eeeb835b",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "1fd78ab38e64ce87b50692cd620668ae12060618b4e19412e0ab5674d6d7a796",
+ "security.html": "4cf97b0f2e3c39bdb1ee3cc1be1485414165efbc6740e679f609b98cbde0eaf0",
  "sitemap.xml": "5cdb9ab54bb1f9c126e10e5983b0606cea28294fd165a0d69312c8e2e7fd70dd",
- "terms.html": "cb49e6d527c89715c254ed1659d0c931c598d79e6e87fbc78a8802ce730f38c3",
- "why-it-matters.html": "4355d101b7f0a3d13b3c01034eaac5e17c810f2aca8675c9f4a47e7d665b6c44"
+ "terms.html": "cde288e912d858281b042983d9bc341afd9a54f31fbcdda1b35bbb91c02d9b19",
+ "why-it-matters.html": "a0c8d800df839dc156b9a3ad57bc80e137f7bca997b2c032a1070b51558cd9c5"
 }
 
 
