@@ -241,7 +241,7 @@ Built on the seventeenth publish, on branch eighteenth-publish-dark-first-page. 
 * New files: public/assets/dark-20261221.css (loaded last on every page) and public/assets/cards-20261221.js (homepage). Swiping works without the script.
 * Color, from Paul's question about the old logo: the original Washborne navy, #1A253D, with the logo's cream, #F2EEE3, replaces black and gold on phones and tablets. Navy could not simply replace the gold on black (contrast 1.3 to 1), so navy became the background. White on navy is 14.2 to 1, cream on navy 13.2 to 1. On the light part of each page, buttons, small labels and prices are navy too. Desktop still uses black and brass.
 
-## Nineteenth publish, December 21, 2026: navy, cream and gold (preview only, not live)
+## Nineteenth publish, December 21, 2026: navy, cream and gold (live)
 
 Built on the eighteenth publish, which stayed a preview, on branch nineteenth-publish-navy-rebuild. The preview is built from the files in vercel-build, pinned to commit 5f0adb3. Production only after Paul approves.
 
@@ -256,3 +256,5 @@ Built on the eighteenth publish, which stayed a preview, on branch nineteenth-pu
 * Price: Paul asked for $10,000 to start in place of $10,300. The installation fee is now $5,200 (was $5,500) so the parts add up: $5,200 + $1,000 first month + about $3,800 for the Mac. Totals paid to Washborne are now $6,200, $8,200 for three months and $17,200 for a year; about $11,700 to start with the M5 Ultra. The pricing page now opens with the all in cost.
 * Fixed before going live: the gold Book a demo button now stays in the header on phones narrower than 360px; Back now works from the last card on tablets and phones held sideways; the headline has room to fit on its line in Safari.
 * Tested before going live: ten pages at twelve sizes from 320 to 2560px in Chrome; menu, every menu link, six cards, every demo question, sources and booking buttons clicked in Chrome and in WebKit, the engine Safari uses. No failures left.
+
+Paul approved it, and the nineteenth publish went live on December 21, 2026 (deployment dpl_63FbtXozT5x4bcfTP8xiXgD1MpJV, a production redeploy of the preview dpl_3xQtumVGbRTzRCWrJZ89GJeywjZN). To roll back, use the seventeenth publish, dpl_7JkYV8TvraCpTWMHG3wV8V6nBbY6. Start the next publish from this branch, nineteenth-publish-navy-rebuild. Files in /assets are cached for a year, so a changed stylesheet or script needs a new file name from now on.
