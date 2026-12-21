@@ -1,0 +1,7 @@
+/* Washborne phone menu fix (December 21, 2026). Loads last, on every page.
+   The blurred header trapped the menu inside its own 64px once the page had scrolled, so the menu opened with
+   no height. A solid header lets it fill the screen from anywhere on the page. Desktop is unchanged. */
+@media (max-width:1023.98px){
+  .js .site-header.is-scrolled{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--canvas)}
+  .drawer{overscroll-behavior:contain}
+}
