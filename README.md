@@ -167,9 +167,9 @@ Built on the twelfth publish, on branch pricing-page. The preview is built from 
 
 The thirteenth publish (pricing page, menu, booking tags) went live on December 21, 2026 at about 9:55 AM Eastern (Vercel production deploy dpl_4LYMetNQsySj4y6rrTBgoWAfpbGe), after Paul approved the preview.
 
-## Fourteenth publish, December 21, 2026: Pilot price and consumer AI risks (preview only, not live)
+## Fourteenth publish, December 21, 2026: Pilot price and consumer AI risks (live)
 
-Built on the thirteenth publish (pricing page, menu and booking tags), on branch fourteenth-publish-price-and-risks. The preview is built from the files in vercel-build, pinned to commit b096fcb. Production only after Paul approves.
+Built on the thirteenth publish (pricing page, menu and booking tags), on branch fourteenth-publish-price-and-risks. The preview is built from the files in vercel-build, pinned to commit b096fcb. Paul approved it, and it went live on December 21, 2026 (deployment dpl_6nmdK4HJSib1Z4CW2Vwx4gMfXeSh). The previous live version, dpl_4LYMetNQsySj4y6rrTBgoWAfpbGe, stays in Vercel for rollback.
 
 * Restores the firm-buys-hardware changes from the earlier thirteenth publish (branch thirteenth-publish-firm-buys-hardware). The pricing page publish was built on the twelfth publish and overwrote them on the live site. Pilot: $5,500 installation, $6,500 to start, the firm buys the Mac directly from Apple; Pilot spec M5 Max, 64GB, 1TB, with an M5 Ultra 96GB upgrade; footer, terms and security wording.
 * The /pricing page now matches: $6,500 to start, totals of $6,500, $8,500 and $17,500 paid to Washborne, the Mac bought separately, and the footer.
