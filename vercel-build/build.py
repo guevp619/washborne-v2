@@ -1,6 +1,6 @@
 """Vercel build for washborne.com, December 21, 2026, thirteenth publish: the firm buys its hardware directly. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit e7fa0c9344a6aedc4de481a17b4120f38289504e
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 8193421e5bab62b88988bf5e65a50134512e665a
 (branch thirteenth-publish-firm-buys-hardware), checks each one against the tested copy, and writes them to dist/. Built on
 the twelfth publish (website review quick fixes). Changes from it: Pilot installation $5,500, $6,500 to start with the
 first month of support; the firm buys the Mac directly from Apple; Pilot spec M5 Max, 64GB memory, 1TB storage, with an
@@ -10,7 +10,7 @@ Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/e7fa0c9344a6aedc4de481a17b4120f38289504e/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/8193421e5bab62b88988bf5e65a50134512e665a/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "8906d4ad3515774296e90809e4f9bc2445818340e9e68575d8d3b679c1343b40",
@@ -43,7 +43,7 @@ FILES = {
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
  "case-study.html": "ff91cbfe9b26bddbc61048166eb1b660f30833215fc5af375d0a884fc2840687",
- "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
+ "compare.html": "32e632594d7369af4de513ac9aacbd063d80e33c9d8e1b35aa704e0492b07575",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
  "index.html": "85dd30a6a5df762409cd20c77f097d4171e3cd3f78c7136d2cc826f976bf393a",
@@ -55,7 +55,7 @@ FILES = {
  "privacy.html": "bc509e3ee03babe1bd7657bdce1e84a2ffef1fc7d7648678b70cfca923323f65",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
  "security.html": "2c35485e22ad3a099625d968f0807ecacee34c76a08d9c1ccf6f8f111c3bbb8c",
- "sitemap.xml": "302f9d9cbcd09cf82feb5bc7eca1b96ee0e38976fd0549ebe70b9e9b977bc72b",
+ "sitemap.xml": "cfb3e9a610fd044ad1c136e26780872bb3a81cb29b9f166747d550d155e54671",
  "terms.html": "5bd0cdef023a258bfae7b70c1f45bef4b63ab55ec86f2815fefa1359c433517a",
  "why-it-matters.html": "91cc2a51ab668820d26038f1ef02c76ce3c966ebf38439fa287082d9c6b4d039"
 }

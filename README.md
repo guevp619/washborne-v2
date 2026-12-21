@@ -155,7 +155,7 @@ Built on the eleventh publish, on branch review-quick-fixes. The preview is buil
 
 The twelfth publish is live on washborne.com: /case-study was serving on December 21, 2026 (Vercel production deploy dpl_2rc6CyhBw8KYZfoaoizQmQdezUNF).
 
-## Thirteenth publish, December 21, 2026: the firm buys its hardware (preview only, not live)
+## Thirteenth publish, December 21, 2026: the firm buys its hardware
 
 Built on the twelfth publish, on branch thirteenth-publish-firm-buys-hardware. The preview is built from the files in vercel-build, pinned to commit e7fa0c9. Production only after Paul approves.
 
@@ -166,4 +166,5 @@ Built on the twelfth publish, on branch thirteenth-publish-firm-buys-hardware. T
 * Do we own the computer?, the Hardware row in Technical details for IT teams, and the note under the packages say the firm buys the hardware directly.
 * Footer on every page except Compare: Washborne Inc. provides private AI setup and technical support. Terms: Washborne specifies, installs, and supports AI hardware that your firm buys (effective December 21, 2026). Privacy: Who we are no longer says Washborne provides hardware (effective December 21, 2026). Security: Your firm buys the computer directly and owns it (updated December 21, 2026).
 * Sitemap dates for why-it-matters, security, privacy and terms are December 21, 2026.
-* Not changed: Compare, at Paul's earlier request. Its footer still says Washborne provides AI hardware.
+* Compare: only the footer changed, at Paul's request on December 21, to match every other page. Sitemap date for compare is December 21, 2026. The rest of Compare is unchanged.
+* Final build pinned to commit 8193421.
