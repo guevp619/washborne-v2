@@ -164,3 +164,5 @@ Built on the twelfth publish, on branch pricing-page. The preview is built from 
 * Linked from the homepage Packages section (See full pricing and Pilot details) and the footer on every page except Compare. Sitemap adds /pricing.
 * /packages still redirects to the Packages section of the homepage.
 * Same publish, added at Paul's request: the header and phone menu link Case study to /case-study and Pricing (was Packages) to /pricing, on every page except Compare. Every Book a call link carries utm_source=washborne.com, utm_medium=website and utm_content naming its page (home, pricing, case-study, security, privacy, terms, why-it-matters, 404), so Calendly's booking records show which page each call came from. No scripts are added. The privacy page says so and is effective December 21, 2026. Build pinned to the commit with these changes.
+
+The thirteenth publish (pricing page, menu, booking tags) went live on December 21, 2026 at about 9:55 AM Eastern (Vercel production deploy dpl_4LYMetNQsySj4y6rrTBgoWAfpbGe), after Paul approved the preview.
