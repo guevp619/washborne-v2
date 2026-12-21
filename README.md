@@ -152,3 +152,14 @@ Built on the eleventh publish, on branch review-quick-fixes. The preview is buil
 * New page /case-study (case-study.html): How a Manhattan law firm reviewed about 36,000 messages with local AI. Same figures and attribution as the homepage (about 30,000 texts and 6,000 emails; 5 factual corrections and 3 financial discrepancies flagged; work done by Paul Guevara at the Law Offices of Neal H. Rosenberg, shared with the firm's permission), plus a note that the counts describe this engagement only. Linked from the homepage case study (Read the full case study) and from the footer on every page except Compare, which is unchanged at Paul's earlier request.
 * Sitemap adds /case-study. Homepage date December 21, 2026.
 * Not changed: pricing and support terms, the headline, the booking path.
+
+The twelfth publish went live on December 21, 2026 at about 9:41 PM Eastern on December 20 (Vercel production deploy dpl_2rc6CyhBw8KYZfoaoizQmQdezUNF), after Paul approved the preview.
+
+## Thirteenth publish, December 21, 2026: pricing page (preview only, not live)
+
+Built on the twelfth publish, on branch pricing-page. The preview is built from the files in vercel-build, pinned to commit e1c0042. Production only after Paul approves.
+
+* New page /pricing (pricing.html), Pricing and the Pilot. It uses only terms already on the site: $10,000 to start a Pilot ($9,000 installation including hardware, plus the first month of support), $1,000 a month support, only the first month required, one email to stop with no notice period, what the firm owns, what support covers, Firmwide and High-Volume Review quotes, the $600 extras, and what is not included.
+* What it costs over time: $10,000 to start, $12,000 with three months of support, $21,000 with a year of support. Each counts the first month once and is clearly optional.
+* Linked from the homepage Packages section (See full pricing and Pilot details) and the footer on every page except Compare. Sitemap adds /pricing.
+* /packages still redirects to the Packages section of the homepage.
