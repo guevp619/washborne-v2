@@ -184,7 +184,7 @@ Paul approved it, and it went live on December 21, 2026 (deployment dpl_C7JXpmPT
 
 ## Sixteenth publish, December 21, 2026: sales review (preview only, not live)
 
-Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The preview is built from the files in vercel-build, pinned to commit a1580ff. Production only after Paul approves.
+Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The preview is built from the files in vercel-build, pinned to commit f30ff9e. Production only after Paul approves.
 
 * Price: the hero, the Pilot card, the Cost to start row and the pricing page show the all in cost to start, about $10,300: $6,500 to Washborne plus about $3,800 for the standard Mac Studio (M5 Max, 64GB, 1TB). That Mac was $3,799 at Abt, an Apple retailer, on December 21, 2026; Apple's own store page did not show prices when checked. With the M5 Ultra upgrade, from $5,499, the total is about $12,000. The structured data still lists only Washborne's own fees.
 * Case study: Neal H. Rosenberg's approved paragraph, word for word, on the homepage and /case-study. Four numbers: 36,000 communications, under 30 hours of Paul's time, 8 items flagged, 0 records sent to outside AI providers. A footnote explains the 150 hour estimate (40 to 60 emails an hour and 6 to 12 seconds per text, about 150 to 250 hours). The line saying the numbers do not measure hours saved is gone, and so is "Shared with the firm's permission." Tool names (LM Studio, Ollama, AnythingLLM) now appear only on /case-study, for IT teams.
@@ -194,3 +194,4 @@ Built on the fifteenth publish, on branch sixteenth-publish-sales-review. The pr
 * FAQ: Is it a fit for financial advisors? moved to the end.
 * Plain English: the demo window says Private AI instead of LM Studio, and visible copy says AI models that run on your own computer instead of open weight models. The IT details keep the technical terms. The About section names Interamerican, the Salesforce move and Neal's approved wording, and says Paul sets up every system himself, in person.
 * New stylesheet public/assets/sales-20261221.css, loaded last on the homepage and the case study page.
+* Macs: a new FAQ, Do our lawyers have to use a Mac?, says the Mac sits on the office network like a printer and staff use the AI from their own Windows or Mac computers in a web browser. Firms that prefer not to own a Mac can choose a Windows or Linux computer with an NVIDIA graphics card, quoted separately. The Pilot list (homepage and /pricing), the pricing page and the IT details hardware row say the same. Before selling this, each Pilot needs software that staff reach from a browser, such as AnythingLLM's self hosted server version.
