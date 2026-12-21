@@ -176,6 +176,8 @@ Built on the thirteenth publish (pricing page, menu and booking tags), on branch
 * New homepage section after the hero, What has already gone wrong with consumer AI: The New York Times v. OpenAI log orders, United States v. Heppner, Mata v. Avianca, then four points on what changes with private AI, including newer open-weight models when the license and the computer allow.
 * Why it matters adds the Mata sanctions, a second row (consumer AI chats in discovery, open-weight models keep improving, what private AI does not change) and four sources.
 
-## Fifteenth publish, December 21, 2026: price cards name the installation fee (preview only, not live)
+## Fifteenth publish, December 21, 2026: price cards name the installation fee (live)
 
 Built on the fourteenth publish, same branch. Paul found the Pilot card confusing: it read as if installation were charged on top of the $5,500. The card now says the $5,500 is a one-time installation fee and the computer is not included, then support at $1,000 a month and $6,500 to start. Firmwide and High-Volume Review cards and the pricing page say the same.
+
+Paul approved it, and it went live on December 21, 2026 (deployment dpl_C7JXpmPThtQhoAuXcr8qT7pPxeju). The fourteenth publish, dpl_6nmdK4HJSib1Z4CW2Vwx4gMfXeSh, stays in Vercel for rollback. Start the next publish from this branch, fourteenth-publish-price-and-risks, so these changes are not overwritten.
