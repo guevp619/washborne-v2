@@ -1,17 +1,18 @@
-"""Vercel build for washborne.com, December 21, 2026, thirteenth publish: pricing page. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 21, 2026, thirteenth publish: pricing page, menu and booking tags. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit e1c0042c9d4e124601967606b63568928a519f1c
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit ab1d71a4ffaba950e779dbbde42706b06ccaa7b9
 (branch pricing-page), checks each one against the tested copy, and writes them to dist/. Built on the twelfth publish
 (review quick fixes). Changes from it: new /pricing page (Pricing and the Pilot), linked from the homepage Packages
-section and the footer (Compare unchanged); sitemap adds /pricing.
+section and the footer; the menu's Case study and Pricing links open /case-study and /pricing; every Book a call link
+carries utm tags naming its page; privacy page says so (effective December 21, 2026). Compare unchanged. Sitemap adds /pricing.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/e1c0042c9d4e124601967606b63568928a519f1c/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/ab1d71a4ffaba950e779dbbde42706b06ccaa7b9/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
- "404.html": "0b999b89788f720aacb1d202b1165feae9c269b6fb48a6e26b614cda48aa2910",
+ "404.html": "4ca4a7d5cad821fb5d5fad8dafc53f4cb83450bf8c17d29772bd79c6f047b2a4",
  "apple-touch-icon.png": "645efaf78bed4a87b773697afc447dd2381787332b8fe589064e799cde70150d",
  "assets/chat-demo-20261217c.js": "ec4ca391c11773e170aa9075e8e343d9d58a5dfe440a64196c64e09008bdf772",
  "assets/chat-demo-20261218.js": "0240012e4e2ff7b36cbba03b489b99a12552215b4446d9762569938380179bbf",
@@ -40,23 +41,23 @@ FILES = {
  "assets/night-20261219.css": "4310c2ebe962071c997c49811a50ffad9d8cd77118e8ec48e95b496863d47500",
  "assets/phone-20261218.css": "cf55631fcbf62d5dcbd144d2a17330b07c60b3050e16237f61e780ee2847ce78",
  "assets/review-20261218.css": "7116b8db9dfcc0688830eda8530f560f81f2ce2d57f8ebb6f5d46730c0f01987",
- "case-study.html": "d59b11ecb34ab227796ef02369913f08bcbd53f80dc0fce7c42b92c2075cc4d3",
+ "case-study.html": "ac181d795836c8cff98613b98e9b81419e792cd7b8ef940a2a29bfb87731edad",
  "compare.html": "9a279058caf7f50e2656d86c3c7c6048e1144a69c3dfe053b8b60e2a5b93c26b",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "16f5c3889ad9eb3e8db901aecd0827986ad813346a59d69fcd028caa9eaf336b",
+ "index.html": "eed2aff8b33286da67d6b389f7a52c9428f8eb10e12cfd84e6f70740e6532b22",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
  "og-washborne-private-ai-v4.png": "6a7b3f959db0bedee6752f776d3cd2c14a55251e067f4709feef83ed436a660a",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
- "pricing.html": "c59b561b0dac380338e11a4d1b0034db9f3d1aaa62441d8ca44726f28c137971",
- "privacy.html": "c852a332d9ae659f9df154207f5612facc8f3c109fda2b2c50dce99295b54094",
+ "pricing.html": "51aa803c7af132d0b85960bc36733bd72ee9da7ef6d59746617182747da61bc1",
+ "privacy.html": "05d45b390e150015fb7ec5c05eefb45f940e8b260801e96eff1d94f261b57552",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
- "security.html": "bfa66f029f9786c8ecad7c8cf7a5c1eed15003068112a0236c7c61a31dd01de5",
- "sitemap.xml": "ac2ac2a1d58cb57da9ce2df2968dee4869c416c60d3f461c9ad7e29ff7ee9c03",
- "terms.html": "c11fcfb2c291aa5e34e2f061376ceb16e6b75900c7d2a8a7219fabd0a03344f1",
- "why-it-matters.html": "79c94d9f86dd7faee591e40fbde2a37131b3ac2ef078005ab6e1f91b85af416d"
+ "security.html": "1121cd0ae1ac18c2b8f36804bc3ff53574f20f407580120f520fae898408356a",
+ "sitemap.xml": "12a7f0fd2b1fc178e68b95749b33fedc2c6ed734be405a1d925de52c2eb990a3",
+ "terms.html": "9d8cac4d21a2c1eb9c5886b8065a0623579ed79173bb4526fe8b1e2cf176def6",
+ "why-it-matters.html": "e79f1fc9fb9db232abf71b29132a84ec0095733a5290c9dfba135ef97857c1ab"
 }
 
 
