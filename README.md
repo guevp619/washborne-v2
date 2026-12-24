@@ -259,7 +259,7 @@ Built on the eighteenth publish, which stayed a preview, on branch nineteenth-pu
 
 Paul approved it, and the nineteenth publish went live on December 21, 2026 (deployment dpl_63FbtXozT5x4bcfTP8xiXgD1MpJV, a production redeploy of the preview dpl_3xQtumVGbRTzRCWrJZ89GJeywjZN). To roll back, use the seventeenth publish, dpl_7JkYV8TvraCpTWMHG3wV8V6nBbY6. Start the next publish from this branch, nineteenth-publish-navy-rebuild. Files in /assets are cached for a year, so a changed stylesheet or script needs a new file name from now on.
 
-## Twentieth publish, December 24, 2026: contact form removed (preview, not live yet)
+## Twentieth publish, December 24, 2026: contact form removed (live)
 
 Built on the nineteenth publish, on branch twentieth-publish-remove-contact-form. Production only after Paul approves.
 
@@ -268,3 +268,5 @@ Built on the nineteenth publish, on branch twentieth-publish-remove-contact-form
 * The line Prefer email? now gives office@washborne.com in place of pointing to the form. The request to leave out client names and matter details now sits under the email address.
 * Privacy policy: the two mentions of the inquiry form are gone, and it is effective December 24, 2026.
 * Sitemap dates updated for the homepage and the privacy policy.
+
+Paul approved the preview, and the twentieth publish went live on December 24, 2026 (deployment dpl_HQrG7jNzfHEJGryNt81fPHrDZ6p9, a production redeploy of the preview dpl_GVEDAZzmZDRuJ1sr5SqokFunVWbT). To roll back, use the nineteenth publish, dpl_63FbtXozT5x4bcfTP8xiXgD1MpJV. Start the next publish from this branch, twentieth-publish-remove-contact-form.
