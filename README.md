@@ -258,3 +258,13 @@ Built on the eighteenth publish, which stayed a preview, on branch nineteenth-pu
 * Tested before going live: ten pages at twelve sizes from 320 to 2560px in Chrome; menu, every menu link, six cards, every demo question, sources and booking buttons clicked in Chrome and in WebKit, the engine Safari uses. No failures left.
 
 Paul approved it, and the nineteenth publish went live on December 21, 2026 (deployment dpl_63FbtXozT5x4bcfTP8xiXgD1MpJV, a production redeploy of the preview dpl_3xQtumVGbRTzRCWrJZ89GJeywjZN). To roll back, use the seventeenth publish, dpl_7JkYV8TvraCpTWMHG3wV8V6nBbY6. Start the next publish from this branch, nineteenth-publish-navy-rebuild. Files in /assets are cached for a year, so a changed stylesheet or script needs a new file name from now on.
+
+## Twentieth publish, December 24, 2026: contact form removed (preview, not live yet)
+
+Built on the nineteenth publish, on branch twentieth-publish-remove-contact-form. Production only after Paul approves.
+
+* Paul asked for the contact form at the bottom of the homepage to come out. The Choose a time button, email address and office address stay.
+* On desktop the email and office address moved into the space the form left. On phones they follow the button, as before.
+* The line Prefer email? now gives office@washborne.com in place of pointing to the form. The request to leave out client names and matter details now sits under the email address.
+* Privacy policy: the two mentions of the inquiry form are gone, and it is effective December 24, 2026.
+* Sitemap dates updated for the homepage and the privacy policy.
