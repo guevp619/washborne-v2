@@ -1,12 +1,12 @@
-"""Vercel build for washborne.com, December 21, 2026, nineteenth publish: navy, cream and gold. Preview first; production only after Paul approves.
+"""Vercel build for washborne.com, December 24, 2026, twentieth publish: contact form removed. Preview first; production only after Paul approves.
 
-Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 5f0adb3ac164e44c49f71d2741e399037dd6e771
-(branch nineteenth-publish-navy-rebuild), checks each one against the tested copy, and writes them to dist/.
+Downloads every file in public/ from the GitHub master copy (guevp619/washborne-v2) at commit 28f65a72c2e2becc97233a7276bde8decae8896f
+(branch twentieth-publish-remove-contact-form), checks each one against the tested copy, and writes them to dist/.
 Stops, and nothing is published, if any download fails or any file differs.
 """
 import hashlib, os, shutil, sys, urllib.error, urllib.request
 
-GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/5f0adb3ac164e44c49f71d2741e399037dd6e771/public/'
+GH = 'https://raw.githubusercontent.com/guevp619/washborne-v2/28f65a72c2e2becc97233a7276bde8decae8896f/public/'
 OUT = os.environ.get('WB_OUT', 'dist')
 FILES = {
  "404.html": "4e82390e45e7abd93574b646f482895a46b6ce7893b93a2db5ebdc70de3fdd48",
@@ -51,7 +51,7 @@ FILES = {
  "favicon-navy.svg": "7127880d2152ba65287fdea57eac504c81f82d6b0f41e4d590a9596b0beb4ecc",
  "favicon.png": "e0831f3ec9bfb93a16e83f6ac355bf6af8e7d02b3744c6f7b16f26ff7b6391e2",
  "favicon.svg": "d4b37c13a64e0739692ccd8a7e02fa202aeba9b8e0e0e22639899813cacbda5b",
- "index.html": "b1c1c6fc747600491a05ebc003198a289c2826365af17b3707f08e44a4f9f8ae",
+ "index.html": "10004ccafd0dba01adb22a173fa2abda6b5e0e4bb64bf565b009c5ae110d4bc0",
  "og-washborne-private-ai-v1.png": "9b6a973b95afe2af61babc7f93990beafd909fab4da04e5cd3eee01025abb8b8",
  "og-washborne-private-ai-v2.png": "7222ae1b1fd42de6a810c7f0e33af1278d454cafaf7f70f3ecceae1de0f33912",
  "og-washborne-private-ai-v3.png": "cdba92fdba2caba287f11da605a1f41bc087ab7bde46369b979fd12bfa400359",
@@ -59,10 +59,10 @@ FILES = {
  "og-washborne-private-ai-v5.png": "acaba618c3b66a8055ef9c933c5e77db50dd6e4323ad5cc5d52905ff9eba8063",
  "paul-guevara.webp": "7af4dc19a307a4bd5e6b5f902d6ebc267d79449808d977f752edc262a2053fc8",
  "pricing.html": "9833891d2a4c544ef9b2b06648574c4e6c10d8ae3297716fd2adb71b3a8231c4",
- "privacy.html": "0423ed6e1a005efe6fbec199bc162f33491e50d6c544237e7fb5a719475426ba",
+ "privacy.html": "c5eb229ed417edc35410558d97c64e1291a53e65c719c62ed48a38c16728aa8b",
  "robots.txt": "9e76a7929f4db7ae6be878e68b2038e2457a1a1c634577d501b8bbce48487363",
  "security.html": "1235929937c1e8a256441f277f9a6ad303549954b80f30e73d4c5bef24c3b72c",
- "sitemap.xml": "0d0526d3c86e62795a3cc727fa928590a73d34fb77b590133b588d5a9538ffb9",
+ "sitemap.xml": "f0c2ba8021653e0eadd323765d636a69840ffe05fed112896dfe0813d3537dda",
  "terms.html": "a2557f0244e00edcf9b4aeb066aa6a9d50ba208dcdab30f13c01ade4e73302b9",
  "why-it-matters.html": "42baed7344cc8b35c8994991ce26a864897e7ed01179b6c6238c1416bf7e0fc8"
 }
